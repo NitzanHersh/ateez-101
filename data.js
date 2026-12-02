@@ -238,6 +238,7 @@ window.ATEEZ_DATA = {
         { id: 'say-my-name', title: 'Say My Name', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nKU4OVH18mE', note: 'Opening Morse code spells ATEEZ; Polybius square cipher flashes at 1:39 & 1:44. Introduces HALATEEZ.' },
         { id: 'hala-hala', title: 'HALA HALA (Hearts Awakened, Live Alive)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=QbjmVyP9RFg', note: 'Pure HALATEEZ performance showcase; its rhythm and dance break return in “UP.”' },
         { id: 'wave', title: 'WAVE', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=FIInyEWWW-s', note: 'Hongjoong’s “fishy fishy” and Mingi’s “geonbae” cheers. Later recalled by Sopro as “joy.”' },
+        { id: 'dancing-like-butterfly-wings', title: 'Dancing Like Butterfly Wings', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=1JvnEkxuIOI', note: 'Beloved TREASURE EP.3 encore anthem—euphoric chorus built for jumping and waving lightsticks with ATINY.' },
         { id: 'wonderland', title: 'WONDERLAND (Symphony No. 9 Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=Z_BhMhZpAug', note: 'Kingdom theatrical staple anchored by Jongho’s soaring operatic high note.' },
         { id: 'answer', title: 'Answer', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=yW7wZX3DUaY', note: 'Yeosang’s opening line recalls the Moroccan debut desert; ends with the white-clad antagonist’s arrival.' },
         { id: 'win', title: 'WIN', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=qFtwDgkz_-E', note: 'High-octane pirate chant and perennial tour hype staple.' }
@@ -307,7 +308,8 @@ window.ATEEZ_DATA = {
         { id: 'mamacita', title: 'MAMACITA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=OgpWyR4fwzE', note: 'Part. 5 stage favorite alongside acclaimed B-sides Toxin and Fallin’.' },
         { id: 'drip', title: 'Drip', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=iqQWCYMlMw0', note: 'Part. 6 pre-release. Crashed ship & frozen TV mirror Crazy Form; 100% practical sets & human VFX (no AI).' },
         { id: 'up', title: 'UP', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SGovymtCzvA', note: 'Part. 6 title track (#90 Hot 100). Samples Pirate King, reuses MATZ buildings, and packs callbacks to Say My Name, Deja Vu, HALAZIA, Guerrilla & HALA HALA.' },
-        { id: 'faith', title: 'FAITH & Hollow Victory', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=3I30I8aPcTE', note: 'Part. 6 fan-favorite B-sides primed for the ZERO TO ALL live setlist.' }
+        { id: 'faith', title: 'FAITH', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=3I30I8aPcTE', note: 'Part. 6 fan-favorite B-side primed for the ZERO TO ALL live setlist.' },
+        { id: 'hollow-victory', title: 'Hollow Victory', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=hidB035e8d4', note: 'Dramatic Part. 6 B-side standout built for the ZERO TO ALL live setlist.' }
       ]
     }
   ],
