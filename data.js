@@ -1,0 +1,328 @@
+window.ATEEZ_DATA = {
+  members: [
+    {
+      id: 'seonghwa',
+      name: 'Seonghwa',
+      birth: 'Apr 3, 1998',
+      role: 'Vocalist • Rapper • Performer • Visual',
+      customNick: 'Mother',
+      otherNicks: 'Hwa, Mom of ATEEZ, Toothless',
+      solo: 'Skin',
+      bio: 'Eldest member and theatrical chameleon anchoring dark concepts with razor-sharp facial control and unisex fashion (SONGZIO ambassador).',
+      photo: 'images/members/seonghwa.png',
+      aniteez: {
+        name: 'DDEONGbyeoli', kr: '떵별이', animal: 'Pink Rabbit',
+        img: 'images/aniteez/ddeongbyeoli.png',
+        desc: 'Soft pink bunny with tall ears, bright eyes, and gentle elegance.'
+      }
+    },
+    {
+      id: 'hongjoong',
+      name: 'Hongjoong',
+      birth: 'Nov 7, 1998',
+      role: 'Captain • Main Rapper • Composer • Center',
+      customNick: 'Rainbow Dash',
+      otherNicks: 'Captain, Hong-Cap, Dad of ATEEZ',
+      solo: 'NO1',
+      bio: 'KQ’s first trainee with 195 KOMCA credits, agile high-register raps, live electric guitar intros, and his signature mischievous giggle.',
+      photo: 'images/members/hongjoong.jpg',
+      aniteez: {
+        name: 'JOONGrami', kr: '쭝라미', animal: 'Squirrel',
+        img: 'images/aniteez/joongrami.png',
+        desc: 'Warm golden-orange squirrel packed with Captain charisma.'
+      }
+    },
+    {
+      id: 'yunho',
+      name: 'Yunho',
+      birth: 'Mar 23, 1999',
+      role: 'Main Dancer • Vocalist',
+      customNick: 'Frankenstein',
+      otherNicks: 'Golden Retriever, Big Dog, Powerhouse',
+      solo: 'Slide to me',
+      bio: 'Tallest member (186 cm) and choreography anchor known for effortless weight transfer, warm vocals, and unstoppable stage stamina.',
+      photo: 'images/members/yunho.jpg',
+      aniteez: {
+        name: 'TYUdeongi', kr: '튜덩이', animal: 'Golden Puppy',
+        img: 'images/aniteez/tyudeongi.png',
+        desc: 'Creamy floppy-eared golden retriever radiating sunny energy.'
+      }
+    },
+    {
+      id: 'yeosang',
+      name: 'Yeosang',
+      birth: 'Jun 15, 1999',
+      role: 'Vocalist • Performer • Visual',
+      customNick: 'Mogus',
+      otherNicks: 'Speaker of Facts, Maltese / Doberman',
+      solo: 'Legacy',
+      bio: 'Sculpted visual with ATEEZ’s deepest baritone singing voice, anchoring haunting bridges like HALAZIA and key Cromer lore moments.',
+      photo: 'images/members/yeosang.png',
+      aniteez: {
+        name: 'HETmongi', kr: '헷몽이', animal: 'Maltese',
+        img: 'images/aniteez/hetmongi.png',
+        desc: 'Fluffy white Maltese pup with calm eyes and deadpan charm.'
+      }
+    },
+    {
+      id: 'san',
+      name: 'San',
+      birth: 'Jul 10, 1999',
+      role: 'Main Dancer • Lead Vocalist',
+      customNick: '',
+      otherNicks: 'Sani, Sunshine San, Mountain, Grand Duke',
+      solo: 'Creep',
+      bio: 'Taekwondo-rooted athleticism and fierce theatrical intensity (“Demon Line”) paired with steady, emotive live vocals.',
+      photo: 'images/members/san.png',
+      aniteez: {
+        name: 'SANdeoki', kr: '산더기', animal: 'Purple Cat',
+        img: 'images/aniteez/sandeoki.png',
+        desc: 'Smiling lavender-purple cat with crescent eyes and cozy dimples.'
+      }
+    },
+    {
+      id: 'mingi',
+      name: 'Mingi',
+      birth: 'Aug 9, 1999',
+      role: 'Main Rapper • Main Dancer • Vocalist',
+      customNick: '',
+      otherNicks: 'Mingki, Man Gi, Princess Mingi',
+      solo: 'ROAR',
+      bio: '184 cm powerhouse with a raspy deep rap flow heralded by “Fix On!” Co-writes nearly all his verses and released Fix Off Desire Project: Origin (2026).',
+      photo: 'images/members/mingi.png',
+      aniteez: {
+        name: 'bbyongMING', kr: '뿅밍', animal: 'Yellow Chick',
+        img: 'images/aniteez/bbyongming.png',
+        desc: 'Fluffy yellow chick with cool side-eye swagger and a tiny tuft.'
+      }
+    },
+    {
+      id: 'wooyoung',
+      name: 'Wooyoung',
+      birth: 'Nov 26, 1999',
+      role: 'Main Dancer • Vocalist',
+      customNick: 'Chatterbox',
+      otherNicks: 'Wooyo, Black Cat, Welsh Corgi',
+      solo: 'Sagittarius',
+      bio: 'Final trainee to join KQ; delivers fluid, sensual dance lines (Studio Choom Artist of the Month), bright vocals, and magnetic off-stage humor.',
+      photo: 'images/members/wooyoung.png',
+      aniteez: {
+        name: 'WOOYOnyang', kr: '우요냥', animal: 'Black Cat',
+        img: 'images/aniteez/wooyonyang.png',
+        desc: 'Sleek charcoal-black cat with sharp ears and playful attitude.'
+      }
+    },
+    {
+      id: 'jongho',
+      name: 'Jongho',
+      birth: 'Oct 12, 2000',
+      role: 'Main Vocalist • Maknae',
+      customNick: 'Victorian Child',
+      otherNicks: 'Powerhouse Maknae, The Apple Breaker',
+      solo: 'To be your light',
+      bio: 'Vocal anchor with an A2–C6 range famous for pitch-locked live belts mid-choreography and splitting apples bare-handed while singing.',
+      photo: 'images/members/jongho.jpg',
+      aniteez: {
+        name: 'JJONGbear', kr: '쫑베어', animal: 'Brown Bear',
+        img: 'images/aniteez/jjongbear.png',
+        desc: 'Round brown bear topped with a tiny green apple leaf.'
+      }
+    }
+  ],
+
+  loreActs: [
+    {
+      act: 'Act I', era: 'ZERO : FEVER', years: '2020 – 2021 (Prequel)',
+      text: 'In realistic <strong>World A</strong>, eight teenagers carrying personal wounds unite inside an abandoned warehouse owned by Yeosang’s father. After the group splinters, Hongjoong dreams of a masked man in a black fedora (<strong>HALATEEZ</strong>) and wakes to find the <strong>Cromer</strong>—turning it teleports all eight into <strong>World Z (Strictland)</strong>. Sheltered by the Grimes siblings and allied with Left Eye, ATEEZ inherit the black suits of the imprisoned HALATEEZ. When Android Guardians capture Yeosang, he smashes World Z’s Cromer mid-air to send the other seven back to World A—triggering a time-travel paradox before Yunho’s brother dies. After clashing with cult leader <strong>Henry Jo (Sciensalvar)</strong> over a second Mayan Cromer at the National Museum of Korea, Wooyoung turns it to return the crew to World Z as Men in Black Fedoras, free Yeosang, and broadcast Morse code to Left Eye: <em>SAY MY NAME. ATEEZ.</em>'
+    },
+    {
+      act: 'Act II', era: 'TREASURE', years: '2018 – 2020',
+      text: 'Released first without Diary booklets, <strong>TREASURE</strong> sits at the most debated chronological junction of the saga. Hongjoong confirmed <em>Say My Name</em> acts as a prequel to <em>Pirate King</em>, while visually the MVs mirror Strictland milestones: Yeosang trapped in a glass box (<em>Say My Name</em>), HALATEEZ confronting inner turmoil (<em>HALA HALA</em>), a daydream hiding clear-form Sopro (<em>Illusion</em> → <em>Wave</em>), parallel staircases (<em>WONDERLAND</em>), and a banquet toast between ATEEZ and HALATEEZ interrupted by the Man in White—the first visual appearance of an Android Guardian (<em>Answer</em>).'
+    },
+    {
+      act: 'Act III', era: 'THE WORLD & SPIN OFF', years: '2022 – 2023',
+      text: 'ATEEZ lead the Black Pirates’ revolution in Strictland. Using Left Eye’s chip breakers to free citizens onto the voluntary Black Link (<em>Guerrilla</em>), they inspire oppressed citizens mourning HALATEEZ as “a new Eight” (<em>HALAZIA</em>) and spend six months undercover—Yunho &amp; Jongho as cops, Hongjoong &amp; Mingi as bar gunmen, Seonghwa &amp; Yeosang in a biker gang—to infiltrate Prestige Academy (<em>BOUNCY</em>). Seonghwa allies with <strong>Thunder</strong>, an inside-job prefect resistance led by the “Dancing Girl” from World A. In <em>Crazy Form</em> (<em>EP.FIN : WILL</em>), Left Eye gifts them the discarded relic <strong>Sopro</strong>; Z smashes the Cromer mid-escape and is shot dead by the Thunder Leader as the dimensional surge throws ATEEZ back to World A.'
+    },
+    {
+      act: 'Act IV', era: 'GOLDEN HOUR : Pt. 1–6', years: '2024 – Nov 2026',
+      text: 'Three years back in World A with a shattered Cromer, the eight drift into separate adult careers, “living outside our dreams.” Longing for their old unity, Wooyoung steals and awakens <strong>Sopro</strong> from Yeosang’s villa cabinet. Learning human emotions sequentially like an infant—joy, sadness, embarrassment, shame, and rage—Sopro views Wooyoung as its “mother bird,” turns monstrous after being stomped into the dirt (<em>Adrenaline</em>), and swallows Wooyoung whole as Yeosang charges in (<em>BAD</em>). In <em>Part. 6 (Drip &amp; UP)</em>, San’s food truck broadcasts music into a ruined-city tornado and Wooyoung’s honest confession heals Sopro (“<em>Life is much bigger than any dream</em>”). In reported summaries of the physical Part. 6 booklet, Yunho meets a girl from <strong>World N</strong>—our real world where all eight stayed together as the boy band ATEEZ.'
+    }
+  ],
+
+  memberLoreArcs: [
+    {
+      id: 'hongjoong',
+      wound: 'Scattered family; seeks TV stardom so relatives recognize him and reunite.',
+      worldZ: 'Captain of Black Pirates; undercover bar gunman (OUTLAW); street hooligan (Crazy Form).',
+      career: 'Bestselling sci-fi author & media figure (published World Z memories as a novel).',
+      pivot: 'First to receive & spin the Cromer from Hala-Joong; hacks social feeds to counter Sopro.'
+    },
+    {
+      id: 'seonghwa',
+      wound: 'Controlled by rigid “to-do” lists until witnessing the free dancing girl (Be Free bracelet).',
+      worldZ: 'Strategist; frees Yeosang from glass cell; allies with Thunder Leader; musician (Crazy Form).',
+      career: 'Firefighter & Fire Headquarters calendar model (driven by World Z survivor’s guilt).',
+      pivot: 'Deduces Sopro absorbs its host’s dominant emotion; leads fire-truck assault on Sopro.'
+    },
+    {
+      id: 'yunho',
+      wound: 'Grieving his older musician brother killed in a car crash; former biker.',
+      worldZ: 'Undercover cop; catches falling student with Cromer; ship engineer (Crazy Form).',
+      career: 'Archaeologist & Egypt explorer searching for interdimensional relics.',
+      pivot: 'Tracks Sopro with a spirit scanner; finds World A’s Left Eye; reportedly receives World N reveal.'
+    },
+    {
+      id: 'yeosang',
+      wound: 'Monotonous parental control (“bird in a cage”); flies drones; father locks the Warehouse.',
+      worldZ: 'Imprisoned in glass cell; undercover biker; street hooligan (Crazy Form).',
+      career: 'Stock investor & unicorn-startup executive; invests in Hongjoong’s book.',
+      pivot: 'Smashes World Z Cromer to save crew; hides broken Cromer & Sopro; charges Sopro for Wooyoung.'
+    },
+    {
+      id: 'san',
+      wound: 'Constant relocation across 3 schools; struggles to bond until staying behind for ATEEZ.',
+      worldZ: 'Loyal rebel; underground fighter; musician (Crazy Form).',
+      career: 'Traveling food truck owner & cook embracing “sharing love, eating together.”',
+      pivot: 'Infected by Sopro’s manic joy in GH2; powers electrical counterattack & broadcasts music in GH5–6.'
+    },
+    {
+      id: 'mingi',
+      wound: 'Bullied for poverty; pushes others away during his grandmother’s illness.',
+      worldZ: 'Undercover bar gunman; argues for forced Black Link; intel duo (Crazy Form).',
+      career: 'High-fashion model & global brand muse feeling alienated from street buskers.',
+      pivot: 'Ejects Sopro from a host using a video of her dog; deletes social media under Sopro’s shame wave.'
+    },
+    {
+      id: 'wooyoung',
+      wound: 'Paralyzing stage fright masked by chatter & laughter; brings Mingi into the crew.',
+      worldZ: 'Undercover rebel; masked infiltrator; turns 2nd Cromer; ship engineer (Crazy Form).',
+      career: 'Flight attendant seeking an everyday “stage” after World Z’s adrenaline rush.',
+      pivot: 'Steals & awakens Sopro (“mother bird”); stomps it (GH4); gets swallowed (GH5); heals it (GH6).'
+    },
+    {
+      id: 'jongho',
+      wound: 'Former basketball prodigy derailed by a career-ending leg injury; turns to music.',
+      worldZ: 'Undercover cop; confronts basketball hallucination in yellow smoke; intel duo (Crazy Form).',
+      career: 'Songwriter & idol mentor at a major label.',
+      pivot: 'Stays immune to Sopro via World Z recordings; uses them to awaken Yeosang, Yunho, and Mingi.'
+    }
+  ],
+
+  glossary: [
+    { term: 'HALA & HALATEEZ', badge: 'Canon', text: '<strong>HALA</strong> means <em>“Hearts Awakened, Live Alive.”</em> <strong>HALATEEZ</strong> are the original eight Black Pirates in black suits, masks, and fedoras who resisted Z until captured, transferring their mantle and attire to ATEEZ in the Guardian bunker.' },
+    { term: 'The Cromer', badge: 'Canon', text: 'A lunar hourglass (“key to connecting the world”) with counterparts in World Z and World A (a Mayan relic at the National Museum of Korea). <strong>Full Moon:</strong> teleports across dimensions/time. <strong>Crescent Moon:</strong> dream communication. Shattering it triggers violent spatio-temporal recoil.' },
+    { term: 'World A vs. Strictland (World Z)', badge: 'Canon', text: '<strong>World A</strong> mirrors modern reality—teenage struggles in FEVER, adult disillusionment in GOLDEN HOUR. <strong>Strictland (World Z)</strong> is Dictator Z’s dystopia outlawing emotion and art via ear chips, policed by white-masked cyborg Android Guardians who harvest memories as hallucinogenic yellow smoke.' },
+    { term: 'Sopro (靈)', badge: 'Canon', text: 'Portuguese for <em>“breath”</em> paired with 靈 (<em>“spirit”</em>). A sentient red stone that narrates in red text and amplifies its host’s emotion globally. Dual-world legends trace it to Halazia’s four priest guardians (World Z) and a spiritual bird (World A). Dormant sightings even appear in <em>ILLUSION</em> (2019) and <em>Dreamers</em> (2021).' },
+    { term: 'Black Pirates, Left Eye & Thunder', badge: 'Canon', text: '<strong>Left Eye</strong> is a one-armed dump manager/resistance engineer in World Z (whose daughter died) and a scholar with a living daughter in World A. <strong>Thunder</strong> are Prestige Academy prefects secretly sabotaging Z from within, led by the “Dancing Girl” who dropped the Be Free bracelet in World A and shoots Z dead in <em>WILL</em>.' },
+    { term: 'Henry Jo & Sciensalvar', badge: 'Canon', text: 'A World A scientist and cult leader who raids the National Museum of Korea for the Mayan Cromer, holds Wooyoung at knifepoint, and triggers the out-of-control car crash that kills Yunho’s older brother in <em>FEVER EPILOGUE</em>.' },
+    { term: 'World N', badge: 'Reported (GH Pt. 6)', text: 'Reported via community summaries of the physical <em>GOLDEN HOUR : Part. 6</em> Diary: a girl meets World A Yunho and tells him she comes from <strong>World N</strong>, where all eight boys stayed together as the boy band “ATEEZ”—bridging the multiverse into our real world.' },
+    { term: 'Transmedia Codes & Motifs', badge: 'Canon', text: '<strong>Blue Bird</strong> (Strictland’s suppressed voice; carries a Cromer shard), <strong>Maddox’s Narrations</strong> (<em>Long Journey</em>, <em>Golden Hour</em>), <strong>Morse Code</strong> (<em>Say My Name</em> spells ATEEZ; <em>MOVEMENT</em> ARGs decode to “Eyes in the sky”), and <strong>CRASH TO BEGIN</strong> (GH Pt. 6’s rooftop ship & frozen TV).' }
+  ],
+
+  theories: [
+    { term: 'The Möbius Strip & HALATEEZ Loop', text: 'Strong unconfirmed theory: future ATEEZ eventually loop back on a Möbius strip to become the original HALATEEZ in World Z—citing the Cromer’s twist and the Thunder Leader’s line <em>“the head became the tail and the tail became the head.”</em> Canon confirms they look identical, but never confirms a time loop.' },
+    { term: 'Seven Deadly Sins (Contested)', text: 'Fans map <em>GOLDEN HOUR</em> tracks to sins (e.g., <em>WORK</em> as Greed/Gluttony, <em>In Your Fantasy</em> as Lust, <em>Adrenaline</em> as Wrath, <em>BAD</em> as Envy, <em>Drip</em> as Pride). Canon diaries, however, explicitly structure Sopro around core human emotions (joy, sadness, embarrassment, shame, fear, anger)—making this a thematic lens rather than canon.' },
+    { term: 'Yeosang’s Father = Dictator Z', text: 'Because Yeosang’s controlling father locks the Warehouse and Yeosang writes <em>“I have never been happy in your world”</em>—plus Strictland feels eerily familiar to him—fans suspect Z is his World A father’s counterpart. Canon keeps Z strictly anonymous.' },
+    { term: 'Seonghwa as a Priest Guardian of Halazia', text: 'In the <em>HALAZIA</em> MV, Seonghwa glitches as the bell rings while appearing to gather “breaths,” and four robed figures look down on San. Canon confirms one of four Halazia priest guardians created Sopro, but never links Seonghwa to them.' },
+    { term: 'World N Liminality & Triple Members', text: 'Since N sits just past the alphabet’s midpoint between A and Z, fans theorize Sopro opened a middle realm—and read the triple versions of members in the <em>UP</em> MV (including three Sans and Hongjoongs) as Worlds A, Z, and N colliding.' },
+    { term: 'ZERO TO ALL (2027) as Loop Reset', text: 'Reversing debut <em>All To Zero</em> alongside GH6’s Sopro resolution and 82world’s TREASURE Morse code led fans to suspect an 8-year lore finale. Officially, KQ frames <em>ZERO TO ALL</em> around tracing ATEEZ’s real-world growth since debut with no lore-ending announcement.' }
+  ],
+
+  eras: [
+    {
+      id: 'treasure',
+      title: 'TREASURE Series (2018 – 2020)',
+      lore: 'Establishes the eight-pirate voyage across the desert in search of their personal “Treasure,” culminating in their clash with masked alter egos HALATEEZ and the banquet toast in Answer.',
+      tracks: [
+        { id: 'pirate-king', title: 'Pirate King', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=RqJ1rH9M5G0', note: '2018 debut anthem. Its iconic “OOO-EEE-OOO” chant is directly sampled in 2026’s “UP.”' },
+        { id: 'say-my-name', title: 'Say My Name', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nKU4OVH18mE', note: 'Opening Morse code spells ATEEZ; Polybius square cipher flashes at 1:39 & 1:44. Introduces HALATEEZ.' },
+        { id: 'hala-hala', title: 'HALA HALA (Hearts Awakened, Live Alive)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=QbjmVyP9RFg', note: 'Pure HALATEEZ performance showcase; its rhythm and dance break return in “UP.”' },
+        { id: 'wave', title: 'WAVE', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=FIInyEWWW-s', note: 'Hongjoong’s “fishy fishy” and Mingi’s “geonbae” cheers. Later recalled by Sopro as “joy.”' },
+        { id: 'wonderland', title: 'WONDERLAND (Symphony No. 9 Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=Z_BhMhZpAug', note: 'Kingdom theatrical staple anchored by Jongho’s soaring operatic high note.' },
+        { id: 'answer', title: 'Answer', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=yW7wZX3DUaY', note: 'Yeosang’s opening line recalls the Moroccan debut desert; ends with the white-clad antagonist’s arrival.' },
+        { id: 'win', title: 'WIN', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=qFtwDgkz_-E', note: 'High-octane pirate chant and perennial tour hype staple.' }
+      ]
+    },
+    {
+      id: 'fever',
+      title: 'ZERO : FEVER Series (2020 – 2021)',
+      lore: 'The chronological prequel told through Diary booklets: eight World A teens meet in an abandoned warehouse, turn the Cromer into World Z, and rescue Yeosang from his glass cell.',
+      tracks: [
+        { id: 'inception', title: 'INCEPTION', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2NArH91kHoQ', note: 'Introduces the dream-state Cromer crossing and the “Be Free” bracelet.' },
+        { id: 'thanxx', title: 'THANXX', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=K7LY9Ta0eiY', note: 'Rebellious FEVER medley classic.' },
+        { id: 'fireworks', title: "Fireworks (I'm The One)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=xtcVwuauVV0', note: 'Early setlist igniter with relentless stage energy.' },
+        { id: 'deja-vu', title: 'Deja Vu', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nlnMDttgTbk', note: 'Sultry whisper-rap, Seonghwa’s killing part, and Yeosang’s closing Cromer shot mirrored 5 years later in “UP.”' },
+        { id: 'turbulence', title: 'Turbulence', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=80WvAnsHOdM', note: 'Mid-show emotional anchor; recalled by Sopro in GOLDEN HOUR Pt. 3 as “sorrow.”' },
+        { id: 'the-real', title: 'The Real (Heung Ver.)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=yxfCbV21ck8', note: 'Born on Kingdom: Legendary War; infused with traditional Korean instrumentation as a riotous encore closer.' },
+        { id: 'take-me-home', title: 'Take Me Home', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=uqgzjv8FM3c', note: 'Synthwave fan favorite with one of the best saxophone solos in K-pop.' }
+      ]
+    },
+    {
+      id: 'world',
+      title: 'THE WORLD Series (2022 – 2023)',
+      lore: 'ATEEZ take up the HALATEEZ mantle in Strictland—waging street rebellion (MOVEMENT), infiltrating Prestige Academy (OUTLAW), and clashing with Z as the Cromer shatters (EP.FIN : WILL).',
+      tracks: [
+        { id: 'guerrilla', title: 'Guerrilla (Flag Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2HcVZm_4qAI', note: 'Non-negotiable crowd centerpiece (“BREAK THE WALL!”). MOVEMENT teaser Morse code decoded to “Eyes in the sky.”' },
+        { id: 'cyberpunk', title: 'Cyberpunk', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=JWKaccs2IAM', note: 'Dark, sensual fan-favorite B-side with iconic chair choreography.' },
+        { id: 'bouncy', title: 'BOUNCY (K-HOT CHILLI PEPPERS)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=U0G5OA6ZH5w', note: 'Opened all 34 tracked In Your Fantasy shows. Undercover Prestige Academy infiltration with deadpan absurdities.' },
+        { id: 'wake-up', title: 'Wake Up', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=ZdmFxXMdQ7s', note: 'Features Hongjoong’s fastest rap verse on record, exploding straight into San’s raw vocal outburst.' },
+        { id: 'arriba', title: 'ARRIBA', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=_Pd5fZDV33M', note: 'Confirmed by Hongjoong as the musical prequel to “Crazy Form.”' },
+        { id: 'crazy-form', title: 'Crazy Form', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=9t57C7NcjWo', note: 'Continues BOUNCY with 4 official duo roles, nods to Illusion/HALAZIA/WONDERLAND, and a blue bird post-credit scene.' },
+        { id: 'matz', title: 'MATZ (Hongjoong & Seonghwa)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=3PA5FG1NX9U', note: '1998-liner unit anthem whose exact VFX cityscape is reused in 2026’s “UP.”' },
+        { id: 'its-you', title: "IT's You (Yeosang, San, Wooyoung)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=CeIODBamkQ0', note: 'Sultry unit fan favorite from EP.FIN : WILL.' }
+      ]
+    },
+    {
+      id: 'spinoff',
+      title: 'SPIN OFF : FROM THE WITNESS (Dec 2022)',
+      lore: 'Told through an anonymous Strictland citizen (“the Witness”) grieving the missing HALATEEZ until a great bell rings and “a new Eight” arrive to reignite the revolution.',
+      tracks: [
+        { id: 'halazia', title: 'HALAZIA', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SszP3hlQ55Y', note: 'Burning HALATEEZ scarecrow, Yeosang’s baritone under Jongho’s high notes, San pulling the orb down, and Seonghwa’s “Be Free” bracelet.' }
+      ]
+    },
+    {
+      id: 'gh13',
+      title: 'GOLDEN HOUR : Part. 1–3 (May 2024 – Jul 2025)',
+      lore: 'Three years after returning to World A with a broken Cromer, Wooyoung awakens Sopro at Yeosang’s villa, pulling the crew into Sopro’s seductive spell (Lemon Drop & Club Lucifer).',
+      tracks: [
+        { id: 'work', title: 'WORK', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=VGnOpZhsPk4', note: 'Satirical camp in World A’s desert palette; viral “Gotta work” hook.' },
+        { id: 'ice-on-my-teeth', title: 'Ice On My Teeth', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=5OflOlcHLb8', note: 'Classical strings meet sleek hip-hop swagger; Billboard 200 #1 era.' },
+        { id: 'lemon-drop', title: 'Lemon Drop', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=H4H99b1CjPU', note: 'First Billboard Hot 100 entry (#69). Replaces the forbidden apple with a lemon (purity + deception).' },
+        { id: 'in-your-fantasy', title: 'In Your Fantasy', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=JOF2ZTqvzwY', note: 'First all-English title track (#68 Hot 100), stepping into Sopro’s red-drenched Club Lucifer.' },
+        { id: 'blind', title: 'Blind', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=v6sNecIy7dA', note: 'Latin-infused tour staple.' },
+        { id: 'man-on-fire', title: 'Man on Fire', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=dWpu3zKKuhE', note: 'High-drama performance staple from the In Your Fantasy setlist.' },
+        { id: 'shaboom', title: 'Shaboom', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=CLrRC_UqcpA', note: 'Crowd-jumping festival banger.' },
+        { id: 'enough', title: 'Enough', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=7fg1n7KCnJg', note: 'Emotional tour anthem often paired with FIN : WILL.' },
+        { id: 'solos', title: '8 Member Solos (In Your Fantasy Edition)', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=NAEcctaVer8', note: 'Skin (Seonghwa), NO1 (Hongjoong), Slide to me (Yunho), Legacy (Yeosang), Creep (San), ROAR (Mingi), Sagittarius (Wooyoung), To be your light (Jongho).' }
+      ]
+    },
+    {
+      id: 'gh46',
+      title: 'GOLDEN HOUR : Part. 4–6 (Feb 2026 – Nov 2026)',
+      lore: 'Sopro rises as a graveyard monster (Adrenaline), swallows Wooyoung as Yeosang dives in (BAD), and is healed by Wooyoung’s confession (Drip & UP), revealing World N.',
+      tracks: [
+        { id: 'adrenaline', title: 'Adrenaline', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=vqkfEUqjl6Y', note: 'Part. 4 title track; ATEEZ hunt Sopro with Yunho’s spirit scanner.' },
+        { id: 'nasa', title: 'NASA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=tVJBWoof09Q', note: 'Explosive Part. 4 B-side lock for the 2027 setlist.' },
+        { id: 'bad', title: 'BAD', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=-q_S27LbNKU', note: 'Part. 5 smash with viral chest-popping heart formation dance break.' },
+        { id: 'mamacita', title: 'MAMACITA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=OgpWyR4fwzE', note: 'Part. 5 stage favorite alongside acclaimed B-sides Toxin and Fallin’.' },
+        { id: 'drip', title: 'Drip', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=iqQWCYMlMw0', note: 'Part. 6 pre-release. Crashed ship & frozen TV mirror Crazy Form; 100% practical sets & human VFX (no AI).' },
+        { id: 'up', title: 'UP', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SGovymtCzvA', note: 'Part. 6 title track (#90 Hot 100). Samples Pirate King, reuses MATZ buildings, and packs callbacks to Say My Name, Deja Vu, HALAZIA, Guerrilla & HALA HALA.' },
+        { id: 'faith', title: 'FAITH & Hollow Victory', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=3I30I8aPcTE', note: 'Part. 6 fan-favorite B-sides primed for the ZERO TO ALL live setlist.' }
+      ]
+    }
+  ],
+
+  lines: [
+    { name: 'Demon Line', members: ['hongjoong', 'seonghwa', 'san'], desc: 'Coined by ATINY for the trio who appear practically “possessed” onstage across dark concepts like HALA HALA, WONDERLAND, and HALAZIA.' },
+    { name: 'MATZ (맏즈 / SeongJoong)', members: ['seonghwa', 'hongjoong'], desc: 'Short for mat-hyung (eldest); ATEEZ’s 1998-liner leadership backbone with their own official unit track and MV, “MATZ.”' },
+    { name: '99z (99 Line)', members: ['yunho', 'yeosang', 'san', 'mingi', 'wooyoung'], desc: 'All five 1999-born members, unofficially led by Yunho with their own group chant.' },
+    { name: 'Twin Towers (YunGi)', members: ['yunho', 'mingi'], desc: 'ATEEZ’s tallest duo (186 cm & 184 cm) and longtime best friends who trained together before KQ. Famous for Hongjoong’s innocent Tacoma Dome shoutout.' },
+    { name: 'WooSan', members: ['wooyoung', 'san'], desc: 'Best-friend soulmate duo sharing matching tattoos of their Latin motto “Amicus Ad Aras” (“a friend until the very end”).' },
+    { name: 'Topaz (WooJoong)', members: ['hongjoong', 'wooyoung'], desc: 'Named after their shared November birthstone (Nov 7 & Nov 26), celebrated for playful teasing and fierce loyalty.' },
+    { name: 'Yeowooz (WooSang)', members: ['yeosang', 'wooyoung'], desc: 'Former BigHit trainees; Wooyoung famously left BigHit to follow Yeosang to KQ Entertainment so they could debut together.' },
+    { name: 'Tropical Boys (Sparkling)', members: ['seonghwa', 'yunho', 'san'], desc: 'Born as a backstage joke in Logbook #47—then realized onscreen when all three starred as boy group Sparkling in KBS’s drama Imitation.' },
+    { name: 'Choi Brothers (JongSan)', members: ['san', 'jongho'], desc: 'Non-biological “brothers” sharing the Choi surname who anchor ATEEZ’s powerhouse vocal backbone.' },
+    { name: 'Scaredy-Cat Line', members: ['hongjoong', 'san', 'mingi'], desc: 'Fierce pirates onstage, absolute haunted-house panic icons in WANTEEZ.' },
+    { name: 'WooSanHwa & 2Ho', members: ['wooyoung', 'san', 'seonghwa', 'yunho', 'jongho'], desc: 'Fan-favorite chemistry combos: sultry stage trio WooSanHwa and vocal/variety duo 2Ho (Yunho & Jongho).' }
+  ]
+};

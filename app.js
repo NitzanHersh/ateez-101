@@ -1,0 +1,447 @@
+document.addEventListener('DOMContentLoaded', () => {
+  const { members, loreActs, memberLoreArcs, glossary, theories, eras, lines } = window.ATEEZ_DATA;
+  const memberMap = Object.fromEntries(members.map(m => [m.id, m]));
+
+  const STORAGE_SONGS = 'ateez101_songs_v2';
+  const STORAGE_MVS = 'ateez101_mvs_v2';
+
+  let learnedSongs = new Set(JSON.parse(localStorage.getItem(STORAGE_SONGS) || '[]'));
+  let watchedMVs = new Set(JSON.parse(localStorage.getItem(STORAGE_MVS) || '[]'));
+
+  let activeEra = 'all';
+  let mvOnly = false;
+  let loreOnly = false;
+
+  const allTracks = eras.flatMap(e => e.tracks);
+  const allMVs = allTracks.filter(t => t.mv);
+
+  function saveState() {
+    localStorage.setItem(STORAGE_SONGS, JSON.stringify([...learnedSongs]));
+    localStorage.setItem(STORAGE_MVS, JSON.stringify([...watchedMVs]));
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  function updateProgress() {
+    const sc = learnedSongs.size;
+    const st = allTracks.length;
+    const mc = watchedMVs.size;
+    const mt = allMVs.length;
+
+    document.getElementById('nav-song-count').textContent = `${sc}/${st}`;
+    document.getElementById('home-song-stat').textContent = `${sc} / ${st}`;
+    document.getElementById('home-mv-stat').textContent = `${mc} / ${mt}`;
+    document.getElementById('home-song-bar').style.width = `${st ? Math.round((sc / st) * 100) : 0}%`;
+    document.getElementById('home-mv-bar').style.width = `${mt ? Math.round((mc / mt) * 100) : 0}%`;
+  }
+
+  function switchTab(tabId, scrollToId, updateHash = true) {
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tabId}`));
+    if (updateHash && history.replaceState) {
+      history.replaceState(null, '', `#${tabId}`);
+    }
+    if (scrollToId) {
+      setTimeout(() => {
+        const el = document.getElementById(scrollToId);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
+  function avatarImgHtml(m) {
+    const initials = m.name.slice(0, 2).toUpperCase();
+    return `<img src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createTextNode('${initials}'));" />`;
+  }
+
+  function renderMembers() {
+    const grid = document.getElementById('member-roster');
+    grid.innerHTML = members.map(m => `
+      <article class="member-card">
+        <div class="member-photo-wrap">
+          <img class="member-photo" src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="member-monogram" style="display:none;">${m.name.slice(0, 2).toUpperCase()}</div>
+          <button class="member-aniteez-chip" data-jump-aniteez="true" title="View ${m.aniteez.name}">
+            <img class="mini-mascot" src="${m.aniteez.img}" alt="${m.aniteez.name}" />
+            <span>${m.aniteez.name}</span>
+          </button>
+        </div>
+        <div class="member-body">
+          <div class="member-top">
+            <span class="member-name">${m.name}</span>
+            <span class="member-birth">${m.birth}</span>
+          </div>
+          <div class="member-role">${m.role}</div>
+          <p class="member-bio">${m.bio}</p>
+          ${m.customNick ? `
+          <div class="member-meta">
+            <span class="badge badge-nick">★ ${m.customNick}</span>
+          </div>` : ''}
+        </div>
+      </article>
+    `).join('');
+  }
+
+  const memberNameRegex = new RegExp(
+    `(<[^>]+>)|\\b(${members.map(m => m.name).join('|')})\\b`,
+    'g'
+  );
+  const memberByName = Object.fromEntries(members.map(m => [m.name, m]));
+
+  function linkMemberMentions(html) {
+    return html.replace(memberNameRegex, (match, tag, name) => {
+      if (tag) return tag;
+      const m = memberByName[name];
+      if (!m) return match;
+      return `<span class="member-mention" data-member-id="${m.id}" tabindex="0">${name}</span>`;
+    });
+  }
+
+  function renderLore() {
+    document.getElementById('lore-timeline').innerHTML = loreActs.map(a => `
+      <article class="act-card">
+        <div>
+          <div class="act-label">${a.act}</div>
+          <div class="act-era">${a.era}</div>
+          <div class="act-years">${a.years}</div>
+        </div>
+        <div class="act-text">${linkMemberMentions(a.text)}</div>
+      </article>
+    `).join('');
+
+    const arcsEl = document.getElementById('lore-arcs');
+    if (arcsEl && memberLoreArcs) {
+      arcsEl.innerHTML = memberLoreArcs.map(arc => {
+        const m = memberMap[arc.id];
+        return `
+          <article class="lore-arc-card">
+            <div class="lore-arc-head">
+              <div class="lore-arc-av">${avatarImgHtml(m)}</div>
+              <div>
+                <h3 style="margin-bottom:0;"><span class="member-mention" data-member-id="${m.id}" tabindex="0">${m.name}</span></h3>
+                <div class="muted-sm" style="font-size:0.76rem;">${m.role}</div>
+              </div>
+            </div>
+            <div class="lore-arc-rows">
+              <div><span class="lore-arc-label">World A Youth (FEVER)</span>${linkMemberMentions(arc.wound)}</div>
+              <div><span class="lore-arc-label">World Z Role (THE WORLD)</span>${linkMemberMentions(arc.worldZ)}</div>
+              <div><span class="lore-arc-label">World A Adult (+3 Yrs • GOLDEN HOUR)</span>${linkMemberMentions(arc.career)}</div>
+              <div><span class="lore-arc-label">Pivotal Turning Point</span>${linkMemberMentions(arc.pivot)}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('lore-glossary').innerHTML = glossary.map(g => `
+      <div class="glossary-item">
+        <div class="glossary-head">
+          <h3>${linkMemberMentions(g.term)}</h3>
+          <span class="badge badge-canon">${g.badge}</span>
+        </div>
+        <p>${linkMemberMentions(g.text)}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('lore-theories').innerHTML = theories.map(t => `
+      <div class="glossary-item">
+        <div class="glossary-head">
+          <h3>${linkMemberMentions(t.term)}</h3>
+          <span class="badge badge-theory">Fan Theory</span>
+        </div>
+        <p>${linkMemberMentions(t.text)}</p>
+      </div>
+    `).join('');
+  }
+
+  function renderMusic() {
+    const container = document.getElementById('music-container');
+    const filteredEras = eras
+      .filter(e => activeEra === 'all' || e.id === activeEra)
+      .map(e => ({
+        ...e,
+        tracks: e.tracks.filter(t => (!mvOnly || t.mv) && (!loreOnly || t.lore))
+      }))
+      .filter(e => e.tracks.length > 0);
+
+    if (!filteredEras.length) {
+      container.innerHTML = `<div class="card"><p class="muted-sm">No tracks match the current filters.</p></div>`;
+      return;
+    }
+
+    container.innerHTML = filteredEras.map(era => `
+      <div class="era-block">
+        <div class="era-header">
+          <div class="era-title-row">
+            <h2>${era.title}</h2>
+            <span class="badge">${era.tracks.length} tracks</span>
+          </div>
+          <p class="era-lore">${era.lore}</p>
+        </div>
+        <div class="track-list">
+          ${era.tracks.map(t => {
+            const isLearned = learnedSongs.has(t.id);
+            const isWatched = watchedMVs.has(t.id);
+            return `
+              <div class="track-row ${isLearned ? 'learned' : ''}">
+                <button class="check-btn ${isLearned ? 'checked' : ''}" data-song-toggle="${t.id}" aria-label="Mark ${t.title} learned">✓</button>
+                <div>
+                  <div class="track-title">
+                    <span>${t.title}</span>
+                    ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
+                    ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
+                  </div>
+                  <div class="track-note">${t.note}</div>
+                </div>
+                <div class="track-actions">
+                  ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.mv ? 'Watch MV ↗' : 'Listen ↗'}</a>` : ''}
+                  ${t.mv ? `<button class="mv-check ${isWatched ? 'watched' : ''}" data-mv-toggle="${t.id}">${isWatched ? '✓ Watched' : 'Mark Watched'}</button>` : ''}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function renderFandom() {
+    document.getElementById('aniteez-grid').innerHTML = members.map(m => `
+      <div class="aniteez-card">
+        <div class="aniteez-art">
+          <img src="${m.aniteez.img}" alt="${m.aniteez.name}" />
+        </div>
+        <div class="aniteez-member">${m.name} • ${m.aniteez.animal}</div>
+        <div class="aniteez-name">${m.aniteez.name}</div>
+        <div class="aniteez-kr">${m.aniteez.kr}</div>
+        <p class="aniteez-desc">${m.aniteez.desc}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('lines-grid').innerHTML = lines.map(l => `
+      <div class="line-card">
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
+          <h3 style="margin-bottom:0;">${l.name}</h3>
+          <div class="avatar-stack">
+            ${l.members.map(id => {
+              const m = memberMap[id];
+              return `<div class="av" title="${m.name}">${avatarImgHtml(m)}</div>`;
+            }).join('')}
+          </div>
+        </div>
+        <p class="muted-sm">${l.desc}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('nick-grid').innerHTML = members.map(m => `
+      <div class="nick-card">
+        <div class="nick-av">${avatarImgHtml(m)}</div>
+        <div>
+          <div style="font-weight:700; font-size:0.95rem; margin-bottom:4px;">${m.name}</div>
+          ${m.customNick ? `<div style="margin-bottom:6px;"><span class="badge badge-nick">★ ${m.customNick}</span></div>` : ''}
+          <div class="muted-sm" style="font-size:0.8rem;">${m.otherNicks}</div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  // Event delegation
+  document.addEventListener('click', (e) => {
+    const tabBtn = e.target.closest('[data-tab]');
+    if (tabBtn) { switchTab(tabBtn.dataset.tab); return; }
+
+    const jumpBtn = e.target.closest('[data-tab-jump]');
+    if (jumpBtn) { switchTab(jumpBtn.dataset.tabJump); return; }
+
+    const aniJump = e.target.closest('[data-jump-aniteez]');
+    if (aniJump) { switchTab('fandom', 'aniteez-section'); return; }
+
+    const eraPill = e.target.closest('[data-era-filter]');
+    if (eraPill) {
+      activeEra = eraPill.dataset.eraFilter;
+      document.querySelectorAll('[data-era-filter]').forEach(p => p.classList.toggle('active', p === eraPill));
+      renderMusic();
+      return;
+    }
+
+    if (e.target.id === 'toggle-mv-only') {
+      mvOnly = !mvOnly;
+      e.target.classList.toggle('active', mvOnly);
+      renderMusic();
+      return;
+    }
+
+    if (e.target.id === 'toggle-lore-only') {
+      loreOnly = !loreOnly;
+      e.target.classList.toggle('active', loreOnly);
+      renderMusic();
+      return;
+    }
+
+    const songBtn = e.target.closest('[data-song-toggle]');
+    if (songBtn) {
+      const id = songBtn.dataset.songToggle;
+      if (learnedSongs.has(id)) learnedSongs.delete(id);
+      else learnedSongs.add(id);
+      saveState();
+      updateProgress();
+      renderMusic();
+      return;
+    }
+
+    const mvBtn = e.target.closest('[data-mv-toggle]');
+    if (mvBtn) {
+      const id = mvBtn.dataset.mvToggle;
+      if (watchedMVs.has(id)) watchedMVs.delete(id);
+      else watchedMVs.add(id);
+      saveState();
+      updateProgress();
+      renderMusic();
+      return;
+    }
+
+    const fanPill = e.target.closest('[data-fandom-filter]');
+    if (fanPill) {
+      const cat = fanPill.dataset.fandomFilter;
+      document.querySelectorAll('[data-fandom-filter]').forEach(p => p.classList.toggle('active', p === fanPill));
+      document.querySelectorAll('.fandom-section').forEach(sec => {
+        sec.classList.toggle('hidden', cat !== 'all' && sec.dataset.fandomCat !== cat);
+      });
+      return;
+    }
+
+    if (e.target.id === 'copy-playlist-btn') {
+      const text = allTracks.map(t => `ATEEZ - ${t.title}`).join('\n');
+      navigator.clipboard.writeText(text)
+        .then(() => showToast(`Copied ${allTracks.length} tracks to clipboard!`))
+        .catch(() => showToast('Copy failed — check browser permissions'));
+    }
+  });
+
+  // Member profile hover tooltip for Lore mentions
+  const tooltip = document.createElement('div');
+  tooltip.id = 'member-tooltip';
+  tooltip.className = 'member-tooltip';
+  tooltip.setAttribute('role', 'tooltip');
+  document.body.appendChild(tooltip);
+
+  let activeMention = null;
+
+  function showMemberTooltip(target) {
+    const m = memberMap[target.dataset.memberId];
+    if (!m) return;
+    activeMention = target;
+
+    tooltip.innerHTML = `
+      <div class="mt-header">
+        <img class="mt-photo" src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer" />
+        <div style="min-width:0; flex:1;">
+          <div class="mt-title-row">
+            <span class="mt-name">${m.name}</span>
+            <span class="mt-birth">${m.birth}</span>
+          </div>
+          <div class="mt-role">${m.role}</div>
+        </div>
+      </div>
+      <p class="mt-bio">${m.bio}</p>
+      <div class="mt-footer">
+        <span class="mt-aniteez">
+          <img src="${m.aniteez.img}" alt="${m.aniteez.name}" />
+          <span>${m.aniteez.name} (${m.aniteez.animal})</span>
+        </span>
+        ${m.customNick ? `<span class="badge badge-nick">★ ${m.customNick}</span>` : ''}
+      </div>
+    `;
+
+    tooltip.style.left = '-9999px';
+    tooltip.style.top = '-9999px';
+    tooltip.classList.add('visible');
+
+    const rect = target.getBoundingClientRect();
+    const tw = tooltip.offsetWidth;
+    const th = tooltip.offsetHeight;
+    const pad = 12;
+
+    let left = rect.left + rect.width / 2 - tw / 2;
+    left = Math.max(pad, Math.min(left, window.innerWidth - tw - pad));
+
+    let top = rect.top - th - 10;
+    if (top < pad) {
+      top = rect.bottom + 10;
+    }
+
+    tooltip.style.left = `${Math.round(left)}px`;
+    tooltip.style.top = `${Math.round(top)}px`;
+  }
+
+  function hideMemberTooltip() {
+    activeMention = null;
+    tooltip.classList.remove('visible');
+  }
+
+  document.addEventListener('mouseover', (e) => {
+    const mention = e.target.closest('.member-mention');
+    if (mention && mention !== activeMention) {
+      showMemberTooltip(mention);
+    }
+  });
+
+  document.addEventListener('mouseout', (e) => {
+    const mention = e.target.closest('.member-mention');
+    if (mention && (!e.relatedTarget || !mention.contains(e.relatedTarget))) {
+      hideMemberTooltip();
+    }
+  });
+
+  document.addEventListener('focusin', (e) => {
+    const mention = e.target.closest('.member-mention');
+    if (mention) showMemberTooltip(mention);
+  });
+
+  document.addEventListener('focusout', (e) => {
+    if (e.target.closest('.member-mention')) hideMemberTooltip();
+  });
+
+  document.addEventListener('click', (e) => {
+    const mention = e.target.closest('.member-mention');
+    if (mention) {
+      if (activeMention === mention && tooltip.classList.contains('visible')) {
+        hideMemberTooltip();
+      } else {
+        showMemberTooltip(mention);
+      }
+      return;
+    }
+    if (activeMention) hideMemberTooltip();
+  });
+
+  window.addEventListener('scroll', () => {
+    if (activeMention) hideMemberTooltip();
+  }, { passive: true });
+
+  renderMembers();
+  renderLore();
+  renderMusic();
+  renderFandom();
+  updateProgress();
+
+  // Restore tab from URL hash if present (e.g. #lore, #music, #fandom)
+  const initialHash = location.hash.replace('#', '');
+  if (['home', 'lore', 'music', 'fandom'].includes(initialHash)) {
+    switchTab(initialHash, null, false);
+  }
+
+  // Register PWA service worker when served over HTTPS or localhost
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+});

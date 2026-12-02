@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B101B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ATEEZ 101" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="images/icon.svg" />
+  <title>ATEEZ 101 // ZERO TO ALL Tour Prep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        ATEEZ 101 <span class="sub">// ZERO TO ALL</span>
+      </div>
+      <nav class="nav-tabs" aria-label="Main sections">
+        <button class="nav-btn active" data-tab="home">Home</button>
+        <button class="nav-btn" data-tab="lore">Lore</button>
+        <button class="nav-btn" data-tab="music">Music &amp; MVs</button>
+        <button class="nav-btn" data-tab="fandom">Fandom &amp; ANITEEZ</button>
+      </nav>
+      <div class="nav-progress-pill">
+        <span>Prep:</span>
+        <strong id="nav-song-count">0/0</strong>
+        <span>songs</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME TAB -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="hero-grid">
+        <div class="card hero-card">
+          <span class="eyebrow">2027 World Tour Prep Guide • Tour Concept</span>
+          <h1>ATEEZ 101: From Zero to All</h1>
+          <p class="lead">
+            <strong>Full-Circle Debut Flip:</strong> <em>ZERO TO ALL</em> reverses their 2018 debut <em>TREASURE EP.1 : All To Zero</em>, tracing eight years of challenges and growth.
+          </p>
+          <div class="btn-row">
+            <button class="btn btn-primary" data-tab-jump="music">Open Setlist Tracker</button>
+            <button class="btn" data-tab-jump="lore">Read Lore Summary</button>
+            <button class="btn" data-tab-jump="fandom">Meet ANITEEZ &amp; Lines</button>
+          </div>
+        </div>
+
+        <div class="card progress-card">
+          <div>
+            <span class="eyebrow">Your Tour Prep Progress</span>
+            <h3>Ready for the Arena?</h3>
+            <p class="muted-sm">
+              Check off songs and must-watch MVs in the Music tab. Your progress saves automatically in this browser.
+            </p>
+          </div>
+          <div>
+            <div class="progress-group">
+              <div class="progress-meta">
+                <span>Must-Know Songs</span>
+                <strong id="home-song-stat">0 / 0</strong>
+              </div>
+              <div class="progress-bar"><div id="home-song-bar" class="progress-fill"></div></div>
+            </div>
+            <div class="progress-group">
+              <div class="progress-meta">
+                <span>Essential MVs Watched</span>
+                <strong id="home-mv-stat">0 / 0</strong>
+              </div>
+              <div class="progress-bar"><div id="home-mv-bar" class="progress-fill secondary"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">The Crew (Oldest to Youngest)</span>
+            <h2>Meet the 8 Members</h2>
+          </div>
+          <span class="muted-sm">Click any ANITEEZ badge to jump to the mascots</span>
+        </div>
+        <div id="member-roster" class="member-grid"></div>
+      </div>
+    </section>
+
+    <!-- LORE TAB -->
+    <section id="tab-lore" class="tab-panel">
+      <span class="eyebrow">Official Storyline &amp; Multiverse</span>
+      <h1>The ATEEZ Lore Timeline</h1>
+      <p class="lead">
+        ATEEZ’s discography tells one interconnected sci-fi pirate saga across music videos and physical album Diary booklets. Note that the story was released out of order: <strong>ZERO : FEVER</strong> is the chronological prequel to <strong>TREASURE</strong>.
+      </p>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Chronological Order</span>
+            <h2>Four Acts of the Saga</h2>
+          </div>
+          <span class="badge badge-canon">Official Canon</span>
+        </div>
+        <div id="lore-timeline" class="timeline"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Across All Four Sagas</span>
+            <h2>Character Lore Arcs</h2>
+          </div>
+          <span class="badge badge-canon">FEVER → THE WORLD → GOLDEN HOUR</span>
+        </div>
+        <div id="lore-arcs" class="lore-arcs-grid"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Key Terms &amp; Artifacts</span>
+            <h2>Essential Lore Glossary</h2>
+          </div>
+        </div>
+        <div id="lore-glossary" class="glossary-grid"></div>
+      </div>
+
+      <div class="section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Community Speculation</span>
+            <h2>Popular Fan Theories</h2>
+          </div>
+          <span class="badge badge-theory">Unconfirmed</span>
+        </div>
+        <div id="lore-theories" class="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- MUSIC & MVS TAB -->
+    <section id="tab-music" class="tab-panel">
+      <div class="music-top">
+        <div>
+          <span class="eyebrow">Tour Setlist &amp; Video Hub</span>
+          <h1>Music, MVs &amp; Easter Eggs</h1>
+          <p class="lead">Check off tracks as you learn them and toggle MVs as you watch them. Every era highlights where it sits in the lore plus confirmed callbacks.</p>
+        </div>
+        <div class="btn-row" style="margin-top:0;">
+          <button class="btn btn-primary" id="copy-playlist-btn">Copy Spotify Playlist</button>
+          <a class="btn" href="https://ateez.kqent.com/contents/section/6413df063c5480522d29c6df" target="_blank" rel="noopener">KQ Official MV Hub ↗</a>
+        </div>
+      </div>
+
+      <div class="spotlight-box">
+        <div class="spotlight-head">
+          <div>
+            <span class="eyebrow eyebrow-crimson">Latest Era Spotlight</span>
+            <h2 style="margin-bottom:0;">GOLDEN HOUR : Part. 6 — “UP” &amp; “Drip” Callbacks</h2>
+          </div>
+          <span class="badge badge-crimson">Nov 2026 Release</span>
+        </div>
+        <div class="spotlight-grid">
+          <ul class="spotlight-list">
+            <li><strong>“Pirate King” Sample:</strong> <em>UP</em> directly samples their 2018 debut’s iconic “OOO-EEE-OOO” sea-shanty chant.</li>
+            <li><strong>“MATZ” Cityscape:</strong> VFX breakdowns confirmed <em>UP</em> reuses the exact architectural buildings from the <em>MATZ</em> MV.</li>
+            <li><strong>“Say My Name” &amp; “Deja Vu”:</strong> Mingi weaves the <em>Say My Name</em> chant into his rap, and Yeosang holds the Cromer in a direct mirror of <em>Deja Vu</em>’s final frame.</li>
+          </ul>
+          <ul class="spotlight-list">
+            <li><strong>“HALAZIA”, “Guerrilla” &amp; “HALA HALA”:</strong> Seonghwa stands atop the <em>HALAZIA</em> sphere, San physically breaks through a wall (<em>Guerrilla</em>), and the outro dance break channels <em>HALA HALA</em>.</li>
+            <li><strong>“Drip” vs. “Crazy Form”:</strong> The crashed pirate ship and frozen TV mirror <em>Crazy Form</em>’s sky-ship and crashing television, while the crystal relic echoes Yeosang’s glass cell.</li>
+            <li><strong>100% Practical Sets:</strong> Official credits confirm <em>Drip</em> used real built sets and human VFX artists—no AI generation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="era-filters">
+        <button class="pill active" data-era-filter="all">All Eras</button>
+        <button class="pill" data-era-filter="treasure">TREASURE</button>
+        <button class="pill" data-era-filter="fever">ZERO : FEVER</button>
+        <button class="pill" data-era-filter="world">THE WORLD</button>
+        <button class="pill" data-era-filter="spinoff">SPIN OFF</button>
+        <button class="pill" data-era-filter="gh13">GOLDEN HOUR 1–3</button>
+        <button class="pill" data-era-filter="gh46">GOLDEN HOUR 4–6</button>
+      </div>
+      <div class="filter-bar sub-filters">
+        <button class="pill" id="toggle-mv-only">Must-Watch MVs Only</button>
+        <button class="pill" id="toggle-lore-only">Lore &amp; Easter Eggs Only</button>
+      </div>
+
+      <div id="music-container"></div>
+    </section>
+
+    <!-- FANDOM & ANITEEZ TAB -->
+    <section id="tab-fandom" class="tab-panel">
+      <span class="eyebrow">ATINY Culture &amp; Tour Survival</span>
+      <h1>Fandom Facts &amp; ANITEEZ</h1>
+      <p class="lead">Everything from official ANITEEZ mascots and iconic member lines to concert chants and inside jokes.</p>
+
+      <div class="filter-bar" style="margin-top:24px;" id="fandom-filters">
+        <button class="pill active" data-fandom-filter="all">All Sections</button>
+        <button class="pill" data-fandom-filter="aniteez">ANITEEZ Mascots</button>
+        <button class="pill" data-fandom-filter="lines">Fandom Lines &amp; Duos</button>
+        <button class="pill" data-fandom-filter="concert">Concert Traditions</button>
+        <button class="pill" data-fandom-filter="jokes">Nicknames &amp; Inside Jokes</button>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="aniteez" id="aniteez-section" style="margin-top:24px;">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Official Animal Characters</span>
+            <h2>ANITEEZ Mascots</h2>
+          </div>
+        </div>
+        <div id="aniteez-grid" class="aniteez-grid"></div>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="lines">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Iconic Combinations</span>
+            <h2>Fandom Lines &amp; Duos</h2>
+          </div>
+        </div>
+        <div id="lines-grid" class="lines-grid"></div>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="concert">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Live Show Essentials</span>
+            <h2>Concert Traditions</h2>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Essential Chants &amp; Audio Tags</h3>
+          <ul class="spotlight-list" style="margin-top:12px;">
+            <li><strong>“BREAK THE WALL!”:</strong> The loudest moment of every show during <em>Guerrilla</em>’s bridge and outro—a collective promise not to be weak in front of any wall.</li>
+            <li><strong>Official Greeting:</strong> “8 Makes 1 Team!” (<em>8 makes 1 team! 안녕하세요, 에이티즈입니다!</em>).</li>
+            <li><strong>Fanchant Order (Captain first, then age):</strong> Hongjoong → Seonghwa → Yunho → Yeosang → Sani → Mingi → Wooyoung → Jongho.</li>
+            <li><strong>Captain Hongjoong Rule:</strong> KQ’s CEO officially gave Hongjoong the title “Captain” for their pirate identity—always call him Captain, not just leader.</li>
+            <li><strong>Audio Tags &amp; Producers:</strong> Listen for Mingi’s <em>“Fix On!”</em> before his verses, Hongjoong’s mischievous giggle before rap switch-ups, and KQ’s producing team <strong>Eden-ary</strong> (EDEN, Ollounder, Maddox, Peperoni, Oliv).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section fandom-section" data-fandom-cat="jokes">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Chaos Offstage</span>
+            <h2>Member Nicknames, WANTEEZ &amp; Inside Jokes</h2>
+          </div>
+        </div>
+
+        <div id="nick-grid" class="nick-grid" style="margin-bottom:20px;"></div>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>WANTEEZ &amp; Viral Variety Watchlist</h3>
+            <ul class="spotlight-list" style="margin-top:12px;">
+              <li><strong>“It’s Time to Go to Bed” (Sleeping Mingi Serenade):</strong> Iconic viral dream skit with Mingi as a sleeping woman in ponytails while Seonghwa &amp; Yunho dramatically serenade him (<a class="mv-link" href="https://www.youtube.com/shorts/ZWUx8qPJoEY" target="_blank" rel="noopener">Watch ↗</a>).</li>
+              <li><strong>“It’s Dangerous Outside the BED!” (BED 밖은 위험해!):</strong> Cozy, chaotic bed-bound variety special from the <em>BAD</em> era (<a class="mv-link" href="https://www.youtube.com/watch?v=kOt7Kqx5VQ8" target="_blank" rel="noopener">Watch ↗</a>).</li>
+              <li><strong>WANTEEZ Anesthesia / Health Checkup (Ep. 9–10):</strong> The undisputed hall-of-fame chaos episodes every new ATINY watches first—featuring post-sedation Mingi dancing in the hallway (<a class="mv-link" href="https://www.youtube.com/watch?v=zPxeBdsykmU" target="_blank" rel="noopener">Ep. 9 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=EEdNjyaMMRg" target="_blank" rel="noopener">Ep. 10 ↗</a>).</li>
+              <li><strong>Drunkteez (WANTEEZ Ep. 19–20):</strong> Peak comedy gold as the crew play drinking games, San turns tomato-red after two shots, and chaos takes over (<a class="mv-link" href="https://www.youtube.com/watch?v=6syyndFfdO4" target="_blank" rel="noopener">Ep. 19 ↗</a> <a class="mv-link" href="https://www.youtube.com/watch?v=42G5Y_i4q4Q" target="_blank" rel="noopener">Ep. 20 ↗</a>).</li>
+              <li><strong>Stressor Things:</strong> Haunted-house panic starring the Scaredy-Cat Line (Hongjoong, San, Mingi) (<a class="mv-link" href="https://www.youtube.com/watch?v=6LWP8jc__vc" target="_blank" rel="noopener">Watch ↗</a>).</li>
+              <li><strong>Salary Lupin (M2):</strong> Office-themed spy &amp; mafia chaos where Jongho goes full evil genius and everyone gets dangerously competitive (<a class="mv-link" href="https://www.youtube.com/watch?v=6MiO5d_PQso" target="_blank" rel="noopener">Ep. 1 ↗</a>).</li>
+              <li><strong>Idol Human Theater:</strong> Home of Hongjoong’s USB / Yeosang’s <em>BOUNCY</em> rock skit and the spicy <em>Geuraetguna</em> truth game (<a class="mv-link" href="https://www.youtube.com/watch?v=WiZMsP0Nrco" target="_blank" rel="noopener">Watch ↗</a>).</li>
+              <li><strong>hello82 Try-lingual Live:</strong> ATEEZ attempting to sing <em>WONDERLAND</em> in Spanish with zero hesitation and maximum volume (<a class="mv-link" href="https://www.youtube.com/watch?v=ARpIIPM-Uoo" target="_blank" rel="noopener">Watch ↗</a>).</li>
+              <li><strong>“7 Makes 1 Team / Mingi Belongs to ONEUS”:</strong> On <em>Weekly Idol</em>, when a host asked one member close to ONEUS to switch teams, Mingi sprinted across the stage without hesitation.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Hall-of-Fame Picket Quotes &amp; Viral Memes</h3>
+            <ul class="spotlight-list" style="margin-top:12px;">
+              <li><strong>Seonghwa:</strong> <em>“WHO MADE THIS?!”</em> (dramatic eating-reaction meme that went viral across K-pop — <a class="mv-link" href="https://www.youtube.com/watch?v=Tenn3r_W7BA" target="_blank" rel="noopener">Clip ↗</a>), <em>“Sexy Baby Shark”</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=ZvMn5bu346Y" target="_blank" rel="noopener">Clip ↗</a>), and <em>“So hawt.”</em></li>
+              <li><strong>Jongho:</strong> <em>“DEEP IN MA HEART, DEEP IN MA SOUL”</em> (deadpan English catchphrase — <a class="mv-link" href="https://www.youtube.com/watch?v=4LZ_nydrIQQ" target="_blank" rel="noopener">Clip ↗</a>), <em>“While we were dating?!?”</em>, and splitting apples bare-handed while belting high notes (<a class="mv-link" href="https://www.youtube.com/watch?v=WNmDalJuXpc" target="_blank" rel="noopener">Clip ↗</a>).</li>
+              <li><strong>Mingi:</strong> <em>“I cannot Englishy”</em> / <em>“I can speak Korean”</em> (rookie LA pharmacy panic turned legendary comeback — <a class="mv-link" href="https://www.youtube.com/watch?v=1h3VfmrMXxk" target="_blank" rel="noopener">Clip ↗</a>) and calling Hongjoong <em>“KOREAN BIG MINION”</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=_-lrxce8aVo" target="_blank" rel="noopener">Clip ↗</a>).</li>
+              <li><strong>Hongjoong:</strong> <em>“PLAAATTTTFORM!”</em> (exaggerated English pronunciation meme — <a class="mv-link" href="https://www.youtube.com/watch?v=G7dkf6vvn7Y" target="_blank" rel="noopener">Clip ↗</a>) and <em>“WHO called you ugly?!”</em> (defending Wooyoung before San owned up — <a class="mv-link" href="https://www.youtube.com/watch?v=CsPZs0-HFiU" target="_blank" rel="noopener">Clip ↗</a>).</li>
+              <li><strong>Yeosang:</strong> <em>“Emma Watson is mine”</em> (<a class="mv-link" href="https://www.youtube.com/shorts/xZ-lzUuozgU" target="_blank" rel="noopener">Clip ↗</a>), <em>“I got a p-p-p-p-ponytail”</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=2imBJVummO4" target="_blank" rel="noopener">Clip ↗</a>), <em>“I’m taller than you!”</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=Hz16X4zHsXI" target="_blank" rel="noopener">Clip ↗</a>), and <em>“This is an affair!”</em></li>
+              <li><strong>Yunho:</strong> Silently stealing a single Lego piece from Seonghwa &amp; San’s live build (<a class="mv-link" href="https://www.youtube.com/watch?v=NfHxOp04GGE" target="_blank" rel="noopener">Clip ↗</a>) and Spider-Man fan chaos: <em>“Spider webs come out from my butt”</em> (<a class="mv-link" href="https://www.youtube.com/watch?v=zJQCK_BY0Eo" target="_blank" rel="noopener">Clip ↗</a>).</li>
+              <li><strong>San &amp; Wooyoung:</strong> San losing the <em>“I Love You”</em> game to Mingi in 0.1 seconds (<a class="mv-link" href="https://www.youtube.com/watch?v=gOlZk1BaMxE" target="_blank" rel="noopener">Clip ↗</a>) and Wooyoung’s iconic <em>“ATEEZ left the chat.”</em></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast">Copied to clipboard</div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "ATEEZ 101 // ZERO TO ALL",
+  "short_name": "ATEEZ 101",
+  "description": "Your 2027 World Tour prep guide to ATEEZ: members, official multiverse lore, setlist tracker, and ATINY culture.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B101B",
+  "theme_color": "#0B101B",
+  "icons": [
+    {
+      "src": "images/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
