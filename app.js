@@ -318,13 +318,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       return;
     }
-
-    if (e.target.id === 'copy-playlist-btn') {
-      const text = allTracks.map(t => `ATEEZ - ${t.title}`).join('\n');
-      navigator.clipboard.writeText(text)
-        .then(() => showToast(`Copied ${allTracks.length} tracks to clipboard!`))
-        .catch(() => showToast('Copy failed — check browser permissions'));
-    }
   });
 
   // Member profile hover tooltip for Lore mentions
