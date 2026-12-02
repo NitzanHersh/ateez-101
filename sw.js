@@ -1,10 +1,10 @@
-const CACHE_NAME = 'ateez-101-v3';
+const CACHE_NAME = 'ateez-101-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './styles.css',
-  './data.js',
-  './app.js',
+  './styles.css?v=4',
+  './data.js?v=4',
+  './app.js?v=4',
   './manifest.json',
   './images/icon.svg'
 ];
@@ -26,9 +26,9 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: 'no-cache' })
       .then((res) => {
-        if (res.ok && event.request.url.startsWith(self.location.origin)) {
+        if (res.ok) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
         }
