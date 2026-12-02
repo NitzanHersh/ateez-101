@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function switchTab(tabId, scrollToId, updateHash = true) {
+    if (typeof hideMemberTooltip === 'function') hideMemberTooltip();
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tabId}`));
     if (tabId === 'music') {
@@ -189,7 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return `
           <article class="lore-arc-card">
             <div class="lore-arc-head">
-              <div class="lore-arc-av">${avatarImgHtml(m)}</div>
+              <div class="lore-arc-av" data-member-id="${m.id}" tabindex="0">${avatarImgHtml(m)}</div>
               <div>
                 <h3 style="margin-bottom:0;"><span class="member-mention" data-member-id="${m.id}" tabindex="0">${m.name}</span></h3>
                 <div class="muted-sm" style="font-size:0.76rem;">${m.role}</div>
@@ -249,7 +250,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <h2>${era.title}</h2>
             <span class="badge">${era.tracks.length} tracks</span>
           </div>
-          <p class="era-lore">${era.lore}</p>
+          <p class="era-lore">${linkMemberMentions(era.lore)}</p>
         </div>
         <div class="track-list">
           ${era.tracks.map(t => {
@@ -260,11 +261,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 <button class="check-btn ${isLearned ? 'checked' : ''}" data-song-toggle="${t.id}" aria-label="Mark ${t.title} learned">✓</button>
                 <div>
                   <div class="track-title">
-                    <span>${t.title}</span>
+                    <span>${linkMemberMentions(t.title)}</span>
                     ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
                     ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
                   </div>
-                  <div class="track-note">${t.note}</div>
+                  <div class="track-note">${linkMemberMentions(t.note)}</div>
                 </div>
                 <div class="track-actions">
                   ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.mv ? 'Watch MV ↗' : 'Listen ↗'}</a>` : ''}
@@ -284,14 +285,14 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="aniteez-art">
           <img src="${m.aniteez.img}" alt="${m.aniteez.name}" />
         </div>
-        <div class="aniteez-member">${m.name} • ${m.aniteez.animal}</div>
+        <div class="aniteez-member">${linkMemberMentions(m.name)} • ${m.aniteez.animal}</div>
         <div class="aniteez-name-row">
           <span class="aniteez-name">${m.aniteez.name}</span>
           ${pronounceBtnHtml(m.aniteez.name, m.aniteez.kr, m.aniteez.pronounce)}
         </div>
         <div class="aniteez-kr">${m.aniteez.kr}</div>
         <p class="aniteez-desc">${m.aniteez.desc}</p>
-        <button type="button" class="aniteez-member-chip" data-jump-member="member-${m.id}" title="View ${m.name}">
+        <button type="button" class="aniteez-member-chip" data-jump-member="member-${m.id}" data-member-id="${m.id}" aria-label="View ${m.name}">
           <span class="mini-member">${avatarImgHtml(m)}</span>
           <span>${m.name}</span>
         </button>
@@ -305,21 +306,21 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="avatar-stack">
             ${l.members.map(id => {
               const m = memberMap[id];
-              return `<div class="av" title="${m.name}">${avatarImgHtml(m)}</div>`;
+              return `<div class="av" data-member-id="${m.id}" tabindex="0" aria-label="${m.name}">${avatarImgHtml(m)}</div>`;
             }).join('')}
           </div>
         </div>
-        <p class="muted-sm">${l.desc}</p>
+        <p class="muted-sm">${linkMemberMentions(l.desc)}</p>
       </div>
     `).join('');
 
     document.getElementById('nick-grid').innerHTML = members.map(m => `
       <div class="nick-card">
-        <div class="nick-av">${avatarImgHtml(m)}</div>
+        <div class="nick-av" data-member-id="${m.id}" tabindex="0" aria-label="${m.name}">${avatarImgHtml(m)}</div>
         <div>
-          <div style="font-weight:700; font-size:0.95rem; margin-bottom:4px;">${m.name}</div>
+          <div style="font-weight:700; font-size:0.95rem; margin-bottom:4px;"><span class="member-mention" data-member-id="${m.id}" tabindex="0">${m.name}</span></div>
           ${m.customNick ? `<div style="margin-bottom:6px;"><span class="badge badge-nick">★ ${m.customNick}</span></div>` : ''}
-          <div class="muted-sm" style="font-size:0.8rem;">${m.otherNicks}</div>
+          <div class="muted-sm" style="font-size:0.8rem;">${linkMemberMentions(m.otherNicks)}</div>
         </div>
       </div>
     `).join('');
@@ -463,35 +464,39 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   document.addEventListener('mouseover', (e) => {
-    const mention = e.target.closest('.member-mention');
-    if (mention && mention !== activeMention) {
-      showMemberTooltip(mention);
+    const target = e.target.closest('[data-member-id]');
+    if (target && target !== activeMention) {
+      showMemberTooltip(target);
     }
   });
 
   document.addEventListener('mouseout', (e) => {
-    const mention = e.target.closest('.member-mention');
-    if (mention && (!e.relatedTarget || !mention.contains(e.relatedTarget))) {
+    const target = e.target.closest('[data-member-id]');
+    if (target && (!e.relatedTarget || !target.contains(e.relatedTarget))) {
       hideMemberTooltip();
     }
   });
 
   document.addEventListener('focusin', (e) => {
-    const mention = e.target.closest('.member-mention');
-    if (mention) showMemberTooltip(mention);
+    const target = e.target.closest('[data-member-id]');
+    if (target) showMemberTooltip(target);
   });
 
   document.addEventListener('focusout', (e) => {
-    if (e.target.closest('.member-mention')) hideMemberTooltip();
+    if (e.target.closest('[data-member-id]')) hideMemberTooltip();
   });
 
   document.addEventListener('click', (e) => {
-    const mention = e.target.closest('.member-mention');
-    if (mention) {
-      if (activeMention === mention && tooltip.classList.contains('visible')) {
+    const target = e.target.closest('[data-member-id]');
+    if (target) {
+      if (target.closest('button, a')) {
+        hideMemberTooltip();
+        return;
+      }
+      if (activeMention === target && tooltip.classList.contains('visible')) {
         hideMemberTooltip();
       } else {
-        showMemberTooltip(mention);
+        showMemberTooltip(target);
       }
       return;
     }
@@ -502,10 +507,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (activeMention) hideMemberTooltip();
   }, { passive: true });
 
+  function linkStaticMemberMentions() {
+    document.querySelectorAll('.spotlight-list li, .fandom-section[data-fandom-cat="concert"] li, .fandom-section[data-fandom-cat="jokes"] li')
+      .forEach(li => { li.innerHTML = linkMemberMentions(li.innerHTML); });
+  }
+
   renderMembers();
   renderLore();
   renderMusic();
   renderFandom();
+  linkStaticMemberMentions();
   updateProgress();
 
   // Restore tab from URL hash if present (e.g. #lore, #music, #fandom)
