@@ -126,12 +126,12 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderMembers() {
     const grid = document.getElementById('member-roster');
     grid.innerHTML = members.map(m => `
-      <article class="member-card">
+      <article class="member-card" id="member-${m.id}">
         <div class="member-photo-wrap">
           <img class="member-photo" src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer"
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
           <div class="member-monogram" style="display:none;">${m.name.slice(0, 2).toUpperCase()}</div>
-          <button class="member-aniteez-chip" data-jump-aniteez="true" title="View ${m.aniteez.name}">
+          <button class="member-aniteez-chip" data-jump-aniteez="aniteez-${m.id}" title="View ${m.aniteez.name}">
             <img class="mini-mascot" src="${m.aniteez.img}" alt="${m.aniteez.name}" />
             <span>${m.aniteez.name}</span>
           </button>
@@ -280,7 +280,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderFandom() {
     document.getElementById('aniteez-grid').innerHTML = members.map(m => `
-      <div class="aniteez-card">
+      <div class="aniteez-card" id="aniteez-${m.id}">
         <div class="aniteez-art">
           <img src="${m.aniteez.img}" alt="${m.aniteez.name}" />
         </div>
@@ -291,6 +291,10 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         <div class="aniteez-kr">${m.aniteez.kr}</div>
         <p class="aniteez-desc">${m.aniteez.desc}</p>
+        <button type="button" class="aniteez-member-chip" data-jump-member="member-${m.id}" title="View ${m.name}">
+          <span class="mini-member">${avatarImgHtml(m)}</span>
+          <span>${m.name}</span>
+        </button>
       </div>
     `).join('');
 
@@ -337,7 +341,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (jumpBtn) { switchTab(jumpBtn.dataset.tabJump); return; }
 
     const aniJump = e.target.closest('[data-jump-aniteez]');
-    if (aniJump) { switchTab('fandom', 'aniteez-section'); return; }
+    if (aniJump) { switchTab('fandom', aniJump.dataset.jumpAniteez || 'aniteez-section'); return; }
+
+    const memJump = e.target.closest('[data-jump-member]');
+    if (memJump) { switchTab('home', memJump.dataset.jumpMember); return; }
 
     const eraPill = e.target.closest('[data-era-filter]');
     if (eraPill) {
