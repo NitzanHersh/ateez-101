@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ateez-101-v1';
+const CACHE_NAME = 'ateez-101-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -24,7 +24,7 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
+  if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
   event.respondWith(
     fetch(event.request)
       .then((res) => {

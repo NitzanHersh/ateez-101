@@ -44,6 +44,12 @@ document.addEventListener('DOMContentLoaded', () => {
   function switchTab(tabId, scrollToId, updateHash = true) {
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tabId}`));
+    if (tabId === 'music') {
+      const spotifyIframe = document.getElementById('spotify-embed-iframe');
+      if (spotifyIframe && !spotifyIframe.getAttribute('src') && spotifyIframe.dataset.src) {
+        spotifyIframe.src = spotifyIframe.dataset.src;
+      }
+    }
     if (updateHash && history.replaceState) {
       history.replaceState(null, '', `#${tabId}`);
     }
