@@ -45,12 +45,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof hideMemberTooltip === 'function') hideMemberTooltip();
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tabId}`));
-    if (tabId === 'music') {
-      const spotifyIframe = document.getElementById('spotify-embed-iframe');
-      if (spotifyIframe && !spotifyIframe.getAttribute('src') && spotifyIframe.dataset.src) {
-        spotifyIframe.src = spotifyIframe.dataset.src;
-      }
-    }
     if (updateHash && history.replaceState) {
       history.replaceState(null, '', `#${tabId}`);
     }
@@ -328,6 +322,34 @@ document.addEventListener('DOMContentLoaded', () => {
     if (speakBtn) {
       e.stopPropagation();
       speakPronunciation(speakBtn.dataset.speakKr, speakBtn.dataset.speakEn, speakBtn);
+      return;
+    }
+
+    if (e.target.id === 'spotify-toggle-btn') {
+      const dock = document.getElementById('spotify-dock');
+      if (dock) {
+        const minimized = dock.classList.toggle('is-minimized');
+        e.target.textContent = minimized ? 'Show Player' : 'Minimize';
+        e.target.setAttribute('aria-expanded', String(!minimized));
+      }
+      return;
+    }
+
+    if (e.target.id === 'spotify-size-btn') {
+      const dock = document.getElementById('spotify-dock');
+      const iframe = document.getElementById('spotify-embed-iframe');
+      if (dock) {
+        dock.classList.remove('is-minimized');
+        const toggleBtn = document.getElementById('spotify-toggle-btn');
+        if (toggleBtn) {
+          toggleBtn.textContent = 'Minimize';
+          toggleBtn.setAttribute('aria-expanded', 'true');
+        }
+        const expanded = dock.classList.toggle('is-expanded');
+        if (iframe) iframe.setAttribute('height', expanded ? '352' : '152');
+        e.target.textContent = expanded ? 'Mini Player' : 'Full List';
+        e.target.setAttribute('aria-expanded', String(expanded));
+      }
       return;
     }
 

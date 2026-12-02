@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 <body>
 
@@ -34,6 +34,25 @@
         <span>Prep:</span>
         <strong id="nav-song-count">0/0</strong>
         <span>songs</span>
+      </div>
+    </div>
+
+    <div class="spotify-dock" id="spotify-dock">
+      <div class="spotify-dock-inner">
+        <div class="spotify-dock-bar">
+          <div class="spotify-dock-title">
+            <span class="spotify-dot"></span>
+            <span>Tour Prep Playlist</span>
+          </div>
+          <div class="spotify-dock-actions">
+            <button type="button" class="dock-btn" id="spotify-size-btn" aria-expanded="false">Full List</button>
+            <button type="button" class="dock-btn" id="spotify-toggle-btn" aria-expanded="true">Minimize</button>
+            <a class="dock-btn dock-btn-link" href="https://open.spotify.com/playlist/2KbJ1nBDmK43X6p87Zm5d1?si=8759eb9b06234b0e&amp;pt=923c05c314ef956352278e97c70e3199" target="_blank" rel="noopener">Spotify ↗</a>
+          </div>
+        </div>
+        <div class="spotify-dock-frame" id="spotify-dock-frame">
+          <iframe id="spotify-embed-iframe" data-testid="embed-iframe" title="ATEEZ Tour Prep Spotify Playlist" src="https://open.spotify.com/embed/playlist/2KbJ1nBDmK43X6p87Zm5d1?utm_source=generator&amp;theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+        </div>
       </div>
     </div>
   </header>
@@ -159,10 +178,6 @@
           <a class="btn btn-primary" href="https://open.spotify.com/playlist/2KbJ1nBDmK43X6p87Zm5d1?si=8759eb9b06234b0e&amp;pt=923c05c314ef956352278e97c70e3199" target="_blank" rel="noopener">Open Spotify Playlist ↗</a>
           <a class="btn" href="https://ateez.kqent.com/contents/section/6413df063c5480522d29c6df" target="_blank" rel="noopener">KQ Official MV Hub ↗</a>
         </div>
-      </div>
-
-      <div class="spotify-embed">
-        <iframe id="spotify-embed-iframe" data-testid="embed-iframe" title="ATEEZ Tour Prep Spotify Playlist" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/2KbJ1nBDmK43X6p87Zm5d1?utm_source=generator&amp;si=0fee14eb7a284dfc" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
       </div>
 
       <div class="spotlight-box">
@@ -303,7 +318,7 @@
 
   <div id="toast" class="toast">Copied to clipboard</div>
 
-  <script src="data.js?v=7"></script>
-  <script src="app.js?v=7"></script>
+  <script src="data.js?v=8"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>
