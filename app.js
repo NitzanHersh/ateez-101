@@ -292,10 +292,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         <div class="aniteez-kr">${m.aniteez.kr}</div>
         <p class="aniteez-desc">${m.aniteez.desc}</p>
-        <button type="button" class="aniteez-member-chip" data-jump-member="member-${m.id}" data-member-id="${m.id}" aria-label="View ${m.name}">
-          <span class="mini-member">${avatarImgHtml(m)}</span>
-          <span>${m.name}</span>
-        </button>
       </div>
     `).join('');
 
@@ -343,9 +339,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const aniJump = e.target.closest('[data-jump-aniteez]');
     if (aniJump) { switchTab('fandom', aniJump.dataset.jumpAniteez || 'aniteez-section'); return; }
-
-    const memJump = e.target.closest('[data-jump-member]');
-    if (memJump) { switchTab('home', memJump.dataset.jumpMember); return; }
 
     const eraPill = e.target.closest('[data-era-filter]');
     if (eraPill) {
