@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ateez-101-v2';
+const CACHE_NAME = 'ateez-101-v3';
 const CORE_ASSETS = [
   './',
   './index.html',

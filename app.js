@@ -68,6 +68,61 @@ document.addEventListener('DOMContentLoaded', () => {
     return `<img src="${m.photo}" alt="${m.name}" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createTextNode('${initials}'));" />`;
   }
 
+  let cachedVoices = [];
+  if ('speechSynthesis' in window) {
+    const loadVoices = () => { cachedVoices = window.speechSynthesis.getVoices() || []; };
+    loadVoices();
+    window.speechSynthesis.onvoiceschanged = loadVoices;
+  }
+
+  let activeSpeakBtn = null;
+  let speakResetTimer = null;
+
+  function clearSpeakingState() {
+    if (activeSpeakBtn) {
+      activeSpeakBtn.classList.remove('is-speaking');
+      activeSpeakBtn = null;
+    }
+    if (speakResetTimer) {
+      clearTimeout(speakResetTimer);
+      speakResetTimer = null;
+    }
+  }
+
+  function speakPronunciation(krText, fallbackText, btn) {
+    if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
+      showToast(`Pronunciation: ${fallbackText || krText}`);
+      return;
+    }
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    clearSpeakingState();
+
+    const voices = cachedVoices.length ? cachedVoices : (synth.getVoices() || []);
+    const koVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko'));
+    const useKorean = !voices.length || Boolean(koVoice);
+
+    const utter = new SpeechSynthesisUtterance(useKorean ? krText : (fallbackText || krText));
+    utter.lang = useKorean ? 'ko-KR' : 'en-US';
+    if (koVoice) utter.voice = koVoice;
+    utter.rate = 0.88;
+    utter.pitch = 1;
+
+    if (btn) {
+      activeSpeakBtn = btn;
+      btn.classList.add('is-speaking');
+    }
+    utter.onend = clearSpeakingState;
+    utter.onerror = clearSpeakingState;
+    speakResetTimer = setTimeout(clearSpeakingState, 3500);
+
+    synth.speak(utter);
+  }
+
+  function pronounceBtnHtml(label, krText, fallbackText) {
+    return `<button type="button" class="pronounce-btn" data-speak-kr="${krText}" data-speak-en="${fallbackText}" aria-label="Listen to ${label} pronunciation" title="Pronounce ${label} (${fallbackText})"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg></button>`;
+  }
+
   function renderMembers() {
     const grid = document.getElementById('member-roster');
     grid.innerHTML = members.map(m => `
@@ -83,7 +138,10 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         <div class="member-body">
           <div class="member-top">
-            <span class="member-name">${m.name}</span>
+            <span class="member-name-wrap">
+              <span class="member-name">${m.name}</span>
+              ${pronounceBtnHtml(m.name, m.kr, m.pronounce)}
+            </span>
             <span class="member-birth">${m.birth}</span>
           </div>
           <div class="member-role">${m.role}</div>
@@ -227,7 +285,10 @@ document.addEventListener('DOMContentLoaded', () => {
           <img src="${m.aniteez.img}" alt="${m.aniteez.name}" />
         </div>
         <div class="aniteez-member">${m.name} • ${m.aniteez.animal}</div>
-        <div class="aniteez-name">${m.aniteez.name}</div>
+        <div class="aniteez-name-row">
+          <span class="aniteez-name">${m.aniteez.name}</span>
+          ${pronounceBtnHtml(m.aniteez.name, m.aniteez.kr, m.aniteez.pronounce)}
+        </div>
         <div class="aniteez-kr">${m.aniteez.kr}</div>
         <p class="aniteez-desc">${m.aniteez.desc}</p>
       </div>
@@ -262,6 +323,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Event delegation
   document.addEventListener('click', (e) => {
+    const speakBtn = e.target.closest('[data-speak-kr]');
+    if (speakBtn) {
+      e.stopPropagation();
+      speakPronunciation(speakBtn.dataset.speakKr, speakBtn.dataset.speakEn, speakBtn);
+      return;
+    }
+
     const tabBtn = e.target.closest('[data-tab]');
     if (tabBtn) { switchTab(tabBtn.dataset.tab); return; }
 

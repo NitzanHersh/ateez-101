@@ -3,6 +3,8 @@ window.ATEEZ_DATA = {
     {
       id: 'seonghwa',
       name: 'Seonghwa',
+      kr: '성화',
+      pronounce: 'Sung-hwa',
       birth: 'Apr 3, 1998',
       role: 'Vocalist • Rapper • Performer • Visual',
       customNick: 'Mother',
@@ -11,7 +13,7 @@ window.ATEEZ_DATA = {
       bio: 'Eldest member and theatrical chameleon anchoring dark concepts with razor-sharp facial control and unisex fashion (SONGZIO ambassador).',
       photo: 'images/members/seonghwa.png',
       aniteez: {
-        name: 'DDEONGbyeoli', kr: '떵별이', animal: 'Pink Rabbit',
+        name: 'DDEONGbyeoli', kr: '떵별이', pronounce: 'Ddong-byul-ee', animal: 'Pink Rabbit',
         img: 'images/aniteez/ddeongbyeoli.png',
         desc: 'Soft pink bunny with tall ears, bright eyes, and gentle elegance.'
       }
@@ -19,6 +21,8 @@ window.ATEEZ_DATA = {
     {
       id: 'hongjoong',
       name: 'Hongjoong',
+      kr: '홍중',
+      pronounce: 'Hong-joong',
       birth: 'Nov 7, 1998',
       role: 'Captain • Main Rapper • Composer • Center',
       customNick: 'Rainbow Dash',
@@ -27,7 +31,7 @@ window.ATEEZ_DATA = {
       bio: 'KQ’s first trainee with 195 KOMCA credits, agile high-register raps, live electric guitar intros, and his signature mischievous giggle.',
       photo: 'images/members/hongjoong.jpg',
       aniteez: {
-        name: 'JOONGrami', kr: '쭝라미', animal: 'Squirrel',
+        name: 'JOONGrami', kr: '쭝라미', pronounce: 'Joong-ra-mee', animal: 'Squirrel',
         img: 'images/aniteez/joongrami.png',
         desc: 'Warm golden-orange squirrel packed with Captain charisma.'
       }
@@ -35,6 +39,8 @@ window.ATEEZ_DATA = {
     {
       id: 'yunho',
       name: 'Yunho',
+      kr: '윤호',
+      pronounce: 'Yoon-ho',
       birth: 'Mar 23, 1999',
       role: 'Main Dancer • Vocalist',
       customNick: 'Frankenstein',
@@ -43,7 +49,7 @@ window.ATEEZ_DATA = {
       bio: 'Tallest member (186 cm) and choreography anchor known for effortless weight transfer, warm vocals, and unstoppable stage stamina.',
       photo: 'images/members/yunho.jpg',
       aniteez: {
-        name: 'TYUdeongi', kr: '튜덩이', animal: 'Golden Puppy',
+        name: 'TYUdeongi', kr: '튜덩이', pronounce: 'Tyoo-dung-ee', animal: 'Golden Puppy',
         img: 'images/aniteez/tyudeongi.png',
         desc: 'Creamy floppy-eared golden retriever radiating sunny energy.'
       }
@@ -51,6 +57,8 @@ window.ATEEZ_DATA = {
     {
       id: 'yeosang',
       name: 'Yeosang',
+      kr: '여상',
+      pronounce: 'Yuh-sahng',
       birth: 'Jun 15, 1999',
       role: 'Vocalist • Performer • Visual',
       customNick: 'Mogus',
@@ -59,7 +67,7 @@ window.ATEEZ_DATA = {
       bio: 'Sculpted visual with ATEEZ’s deepest baritone singing voice, anchoring haunting bridges like HALAZIA and key Cromer lore moments.',
       photo: 'images/members/yeosang.png',
       aniteez: {
-        name: 'HETmongi', kr: '헷몽이', animal: 'Maltese',
+        name: 'HETmongi', kr: '헷몽이', pronounce: 'Het-mong-ee', animal: 'Maltese',
         img: 'images/aniteez/hetmongi.png',
         desc: 'Fluffy white Maltese pup with calm eyes and deadpan charm.'
       }
@@ -67,6 +75,8 @@ window.ATEEZ_DATA = {
     {
       id: 'san',
       name: 'San',
+      kr: '산',
+      pronounce: 'Sahn',
       birth: 'Jul 10, 1999',
       role: 'Main Dancer • Lead Vocalist',
       customNick: '',
@@ -75,7 +85,7 @@ window.ATEEZ_DATA = {
       bio: 'Taekwondo-rooted athleticism and fierce theatrical intensity (“Demon Line”) paired with steady, emotive live vocals.',
       photo: 'images/members/san.png',
       aniteez: {
-        name: 'SANdeoki', kr: '산더기', animal: 'Purple Cat',
+        name: 'SANdeoki', kr: '산더기', pronounce: 'San-duk-ee', animal: 'Purple Cat',
         img: 'images/aniteez/sandeoki.png',
         desc: 'Smiling lavender-purple cat with crescent eyes and cozy dimples.'
       }
@@ -83,6 +93,8 @@ window.ATEEZ_DATA = {
     {
       id: 'mingi',
       name: 'Mingi',
+      kr: '민기',
+      pronounce: 'Min-gi',
       birth: 'Aug 9, 1999',
       role: 'Main Rapper • Main Dancer • Vocalist',
       customNick: '',
@@ -91,7 +103,7 @@ window.ATEEZ_DATA = {
       bio: '184 cm powerhouse with a raspy deep rap flow heralded by “Fix On!” Co-writes nearly all his verses and released Fix Off Desire Project: Origin (2026).',
       photo: 'images/members/mingi.png',
       aniteez: {
-        name: 'bbyongMING', kr: '뿅밍', animal: 'Yellow Chick',
+        name: 'bbyongMING', kr: '뿅밍', pronounce: 'Bbyong-ming', animal: 'Yellow Chick',
         img: 'images/aniteez/bbyongming.png',
         desc: 'Fluffy yellow chick with cool side-eye swagger and a tiny tuft.'
       }
@@ -99,6 +111,8 @@ window.ATEEZ_DATA = {
     {
       id: 'wooyoung',
       name: 'Wooyoung',
+      kr: '우영',
+      pronounce: 'Woo-young',
       birth: 'Nov 26, 1999',
       role: 'Main Dancer • Vocalist',
       customNick: 'Chatterbox',
@@ -107,7 +121,7 @@ window.ATEEZ_DATA = {
       bio: 'Final trainee to join KQ; delivers fluid, sensual dance lines (Studio Choom Artist of the Month), bright vocals, and magnetic off-stage humor.',
       photo: 'images/members/wooyoung.png',
       aniteez: {
-        name: 'WOOYOnyang', kr: '우요냥', animal: 'Black Cat',
+        name: 'WOOYOnyang', kr: '우요냥', pronounce: 'Woo-yo-nyang', animal: 'Black Cat',
         img: 'images/aniteez/wooyonyang.png',
         desc: 'Sleek charcoal-black cat with sharp ears and playful attitude.'
       }
@@ -115,6 +129,8 @@ window.ATEEZ_DATA = {
     {
       id: 'jongho',
       name: 'Jongho',
+      kr: '종호',
+      pronounce: 'Jong-ho',
       birth: 'Oct 12, 2000',
       role: 'Main Vocalist • Maknae',
       customNick: 'Victorian Child',
@@ -123,7 +139,7 @@ window.ATEEZ_DATA = {
       bio: 'Vocal anchor with an A2–C6 range famous for pitch-locked live belts mid-choreography and splitting apples bare-handed while singing.',
       photo: 'images/members/jongho.jpg',
       aniteez: {
-        name: 'JJONGbear', kr: '쫑베어', animal: 'Brown Bear',
+        name: 'JJONGbear', kr: '쫑베어', pronounce: 'Jjong-bear', animal: 'Brown Bear',
         img: 'images/aniteez/jjongbear.png',
         desc: 'Round brown bear topped with a tiny green apple leaf.'
       }
