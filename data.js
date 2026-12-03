@@ -268,8 +268,22 @@ window.ATEEZ_DATA = {
 
   eras: [
     {
+      id: 'fever',
+      title: 'Act I — ZERO : FEVER Series (2020 – 2021 • Prequel)',
+      lore: 'The chronological prequel told through Diary booklets: eight World A teens meet in an abandoned warehouse, turn the Cromer into World Z, and rescue Yeosang from his glass cell.',
+      tracks: [
+        { id: 'inception', title: 'INCEPTION', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2NArH91kHoQ', note: 'Introduces the dream-state Cromer crossing and the “Be Free” bracelet.' },
+        { id: 'thanxx', title: 'THANXX', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=K7LY9Ta0eiY', note: 'Rebellious FEVER medley classic.' },
+        { id: 'fireworks', title: "Fireworks (I'm The One)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=xtcVwuauVV0', note: 'Early setlist igniter with relentless stage energy.' },
+        { id: 'deja-vu', title: 'Deja Vu', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nlnMDttgTbk', note: 'Sultry whisper-rap, Seonghwa’s killing part, and Yeosang’s closing Cromer shot mirrored 5 years later in “UP.”' },
+        { id: 'turbulence', title: 'Turbulence', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=80WvAnsHOdM', note: 'Mid-show emotional anchor; recalled by Sopro in GOLDEN HOUR Pt. 3 as “sorrow.”' },
+        { id: 'the-real', title: 'The Real (Heung Ver.)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=yxfCbV21ck8', note: 'Born on Kingdom: Legendary War; infused with traditional Korean instrumentation as a riotous encore closer.' },
+        { id: 'take-me-home', title: 'Take Me Home', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=uqgzjv8FM3c', note: 'Synthwave fan favorite with one of the best saxophone solos in K-pop.' }
+      ]
+    },
+    {
       id: 'treasure',
-      title: 'TREASURE Series (2018 – 2020)',
+      title: 'Act II — TREASURE Series (2018 – 2020)',
       lore: 'Establishes the eight-pirate voyage across the desert in search of their personal “Treasure,” culminating in their clash with masked alter egos HALATEEZ and the banquet toast in Answer.',
       tracks: [
         { id: 'pirate-king', title: 'Pirate King', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=RqJ1rH9M5G0', note: '2018 debut anthem. Its iconic “OOO-EEE-OOO” chant is directly sampled in 2026’s “UP.”' },
@@ -283,22 +297,8 @@ window.ATEEZ_DATA = {
       ]
     },
     {
-      id: 'fever',
-      title: 'ZERO : FEVER Series (2020 – 2021)',
-      lore: 'The chronological prequel told through Diary booklets: eight World A teens meet in an abandoned warehouse, turn the Cromer into World Z, and rescue Yeosang from his glass cell.',
-      tracks: [
-        { id: 'inception', title: 'INCEPTION', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2NArH91kHoQ', note: 'Introduces the dream-state Cromer crossing and the “Be Free” bracelet.' },
-        { id: 'thanxx', title: 'THANXX', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=K7LY9Ta0eiY', note: 'Rebellious FEVER medley classic.' },
-        { id: 'fireworks', title: "Fireworks (I'm The One)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=xtcVwuauVV0', note: 'Early setlist igniter with relentless stage energy.' },
-        { id: 'deja-vu', title: 'Deja Vu', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nlnMDttgTbk', note: 'Sultry whisper-rap, Seonghwa’s killing part, and Yeosang’s closing Cromer shot mirrored 5 years later in “UP.”' },
-        { id: 'turbulence', title: 'Turbulence', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=80WvAnsHOdM', note: 'Mid-show emotional anchor; recalled by Sopro in GOLDEN HOUR Pt. 3 as “sorrow.”' },
-        { id: 'the-real', title: 'The Real (Heung Ver.)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=yxfCbV21ck8', note: 'Born on Kingdom: Legendary War; infused with traditional Korean instrumentation as a riotous encore closer.' },
-        { id: 'take-me-home', title: 'Take Me Home', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=uqgzjv8FM3c', note: 'Synthwave fan favorite with one of the best saxophone solos in K-pop.' }
-      ]
-    },
-    {
       id: 'world',
-      title: 'THE WORLD Series (2022 – 2023)',
+      title: 'Act III — THE WORLD Series (2022 – 2023)',
       lore: 'ATEEZ take up the HALATEEZ mantle in Strictland—waging street rebellion (MOVEMENT), infiltrating Prestige Academy (OUTLAW), and clashing with Z as the Cromer shatters (EP.FIN : WILL).',
       tracks: [
         { id: 'guerrilla', title: 'Guerrilla (Flag Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2HcVZm_4qAI', note: 'Non-negotiable crowd centerpiece (“BREAK THE WALL!”). MOVEMENT teaser Morse code decoded to “Eyes in the sky.”' },
@@ -313,7 +313,7 @@ window.ATEEZ_DATA = {
     },
     {
       id: 'spinoff',
-      title: 'SPIN OFF : FROM THE WITNESS (Dec 2022)',
+      title: 'Act III — SPIN OFF : FROM THE WITNESS (Dec 2022)',
       lore: 'Told through an anonymous Strictland citizen (“the Witness”) grieving the missing HALATEEZ until a great bell rings and “a new Eight” arrive to reignite the revolution.',
       tracks: [
         { id: 'halazia', title: 'HALAZIA', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SszP3hlQ55Y', note: 'Burning HALATEEZ scarecrow, Yeosang’s baritone under Jongho’s high notes, San pulling the orb down, and Seonghwa’s “Be Free” bracelet.' }
@@ -321,7 +321,7 @@ window.ATEEZ_DATA = {
     },
     {
       id: 'gh13',
-      title: 'GOLDEN HOUR : Part. 1–3 (May 2024 – Jul 2025)',
+      title: 'Act IV — GOLDEN HOUR : Part. 1–3 (May 2024 – Jul 2025)',
       lore: 'Three years after returning to World A with a broken Cromer, Wooyoung awakens Sopro at Yeosang’s villa, pulling the crew into Sopro’s seductive spell (Lemon Drop & Club Lucifer).',
       tracks: [
         { id: 'work', title: 'WORK', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=VGnOpZhsPk4', note: 'Satirical camp in World A’s desert palette; viral “Gotta work” hook.' },
@@ -337,7 +337,7 @@ window.ATEEZ_DATA = {
     },
     {
       id: 'gh46',
-      title: 'GOLDEN HOUR : Part. 4–6 (Feb 2026 – Nov 2026)',
+      title: 'Act IV — GOLDEN HOUR : Part. 4–6 (Feb 2026 – Nov 2026)',
       lore: 'Sopro rises as a graveyard monster (Adrenaline), swallows Wooyoung as Yeosang dives in (BAD), and is healed by Wooyoung’s confession (Drip & UP), revealing World N.',
       tracks: [
         { id: 'adrenaline', title: 'Adrenaline', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=vqkfEUqjl6Y', note: 'Part. 4 title track; ATEEZ hunt Sopro with Yunho’s spirit scanner.' },
