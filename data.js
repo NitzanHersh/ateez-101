@@ -171,7 +171,12 @@ window.ATEEZ_DATA = {
         { term: 'The Man in White & Glass Box', badge: 'Canon', text: 'The white-masked figure who interrupts the <em>Answer</em> banquet toast—the first visual appearance of an Android Guardian—and the glass display cell where Yeosang is held captive (seen in <em>Say My Name</em> and <em>Deja Vu</em>).' },
         { term: 'Transmedia Codes & Motifs', badge: 'Canon', text: '<strong>Blue Bird</strong> (Strictland’s suppressed voice; carries a Cromer shard), <strong>Maddox’s Narrations</strong> (<em>Long Journey</em>, <em>Golden Hour</em>), and <strong>Morse Code</strong> (<em>Say My Name</em> spells ATEEZ; <em>MOVEMENT</em> ARGs decode to “Eyes in the sky”).' }
       ],
-      text: 'Released first without Diary booklets, <strong>TREASURE</strong> sits at the most debated chronological junction of the saga. Hongjoong confirmed <em>Say My Name</em> acts as a prequel to <em>Pirate King</em>, while visually the MVs mirror Strictland milestones: Yeosang trapped in a glass box (<em>Say My Name</em>), HALATEEZ confronting inner turmoil (<em>HALA HALA</em>), a daydream hiding clear-form Sopro (<em>Illusion</em> → <em>Wave</em>), parallel staircases (<em>WONDERLAND</em>), and a banquet toast between ATEEZ and HALATEEZ interrupted by the <strong>Man in White</strong>—the first visual appearance of an Android Guardian (<em>Answer</em>).'
+      text: 'Released first without Diary booklets, <strong>TREASURE</strong> sits at the most debated chronological junction of the saga. Hongjoong confirmed <em>Say My Name</em> acts as a prequel to <em>Pirate King</em>, while visually the MVs mirror Strictland milestones: Yeosang trapped in a glass box (<em>Say My Name</em>), HALATEEZ confronting inner turmoil (<em>HALA HALA</em>), a daydream hiding clear-form Sopro (<em>Illusion</em> → <em>Wave</em>), parallel staircases (<em>WONDERLAND</em>), and a banquet toast between ATEEZ and HALATEEZ interrupted by the <strong>Man in White</strong>—the first visual appearance of an Android Guardian (<em>Answer</em>).',
+      video: {
+        id: 'H4O9ZURCP1s',
+        title: 'Act II — TREASURE Lore Video',
+        url: 'https://www.youtube.com/watch?v=H4O9ZURCP1s'
+      }
     },
     {
       act: 'Act III', era: 'THE WORLD & SPIN OFF', years: '2022 – 2023',
