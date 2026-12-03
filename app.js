@@ -167,14 +167,35 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function renderLore() {
     document.getElementById('lore-timeline').innerHTML = loreActs.map(a => `
-      <article class="act-card">
-        <div>
-          <div class="act-label">${a.act}</div>
-          <div class="act-era">${a.era}</div>
-          <div class="act-years">${a.years}</div>
-        </div>
-        <div class="act-text">${linkMemberMentions(a.text)}</div>
-      </article>
+      <div class="act-group">
+        ${a.glossary && a.glossary.length ? `
+          <div class="act-glossary">
+            <div class="act-glossary-header">
+              <span class="act-glossary-eyebrow">${a.act} Key Terms &amp; Characters</span>
+              <span class="act-glossary-hint">Read before ${a.act}</span>
+            </div>
+            <div class="act-glossary-grid">
+              ${a.glossary.map(g => `
+                <div class="act-glossary-item">
+                  <div class="glossary-head">
+                    <h3>${linkMemberMentions(g.term)}</h3>
+                    <span class="badge badge-canon">${g.badge}</span>
+                  </div>
+                  <p>${linkMemberMentions(g.text)}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
+        <article class="act-card">
+          <div>
+            <div class="act-label">${a.act}</div>
+            <div class="act-era">${a.era}</div>
+            <div class="act-years">${a.years}</div>
+          </div>
+          <div class="act-text">${linkMemberMentions(a.text)}</div>
+        </article>
+      </div>
     `).join('');
 
     const arcsEl = document.getElementById('lore-arcs');
@@ -201,15 +222,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }).join('');
     }
 
-    document.getElementById('lore-glossary').innerHTML = glossary.map(g => `
-      <div class="glossary-item">
-        <div class="glossary-head">
-          <h3>${linkMemberMentions(g.term)}</h3>
-          <span class="badge badge-canon">${g.badge}</span>
+    const glossaryEl = document.getElementById('lore-glossary');
+    if (glossaryEl && glossary) {
+      glossaryEl.innerHTML = glossary.map(g => `
+        <div class="glossary-item">
+          <div class="glossary-head">
+            <h3>${linkMemberMentions(g.term)}</h3>
+            <span class="badge badge-canon">${g.badge}</span>
+          </div>
+          <p>${linkMemberMentions(g.text)}</p>
         </div>
-        <p>${linkMemberMentions(g.text)}</p>
-      </div>
-    `).join('');
+      `).join('');
+    }
 
     document.getElementById('lore-theories').innerHTML = theories.map(t => `
       <div class="glossary-item">

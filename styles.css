@@ -406,10 +406,51 @@ h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
 }
 
 /* Lore */
-.timeline { display: flex; flex-direction: column; gap: 16px; }
-.act-card {
+.timeline { display: flex; flex-direction: column; gap: 28px; }
+.act-group { display: flex; flex-direction: column; gap: 10px; }
+.act-glossary {
+  background: rgba(19, 26, 41, 0.55);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+}
+.act-glossary-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+.act-glossary-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #93C5FD;
+}
+.act-glossary-hint {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-dim);
+}
+.act-glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 12px;
+}
+.act-glossary-item {
   background: var(--surface);
   border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.act-glossary-item h3 { font-size: 0.94rem; margin-bottom: 0; }
+.act-glossary-item p { font-size: 0.83rem; color: var(--text-muted); line-height: 1.5; }
+
+.act-card {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
   border-radius: var(--radius);
   padding: 24px;
   display: grid;
