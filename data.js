@@ -394,9 +394,9 @@ window.ATEEZ_DATA = {
       ],
       tracks: [
         { id: 'adrenaline', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'Adrenaline', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=vqkfEUqjl6Y', note: 'Part. 4 title track; ATEEZ hunt Sopro with Yunho’s spirit scanner.' },
-        { id: 'nasa', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'NASA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=tVJBWoof09Q', note: 'Explosive Part. 4 B-side lock for the 2027 setlist.' },
+        { id: 'nasa', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'NASA', mv: true, lore: false, linkLabel: 'Watch Performance ↗', url: 'https://www.youtube.com/watch?v=tVJBWoof09Q', note: 'Explosive Part. 4 B-side with a must-watch official Performance Video—lock for the 2027 setlist.' },
         { id: 'bad', album: 'GOLDEN HOUR : Part. 5 (2026)', title: 'BAD', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=-q_S27LbNKU', note: 'Part. 5 smash with viral chest-popping heart formation dance break.' },
-        { id: 'mamacita', album: 'GOLDEN HOUR : Part. 5 (2026)', title: 'MAMACITA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=OgpWyR4fwzE', note: 'Part. 5 stage favorite alongside acclaimed B-sides Toxin and Fallin’.' },
+        { id: 'mamacita', album: 'GOLDEN HOUR : Part. 5 (2026)', title: 'MAMACITA', mv: false, lore: false, linkLabel: 'Watch MV ↗', url: 'https://www.youtube.com/watch?v=1WHI6eI4wtQ', note: 'Part. 5 stage favorite alongside acclaimed B-sides Toxin and Fallin’.' },
         { id: 'drip', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'Drip', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=iqQWCYMlMw0', note: 'Part. 6 pre-release. Crashed ship & frozen TV mirror Crazy Form; 100% practical sets & human VFX (no AI).' },
         { id: 'up', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'UP', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SGovymtCzvA', note: 'Part. 6 title track (#90 Hot 100). Samples Pirate King, reuses MATZ buildings, and packs callbacks to Say My Name, Deja Vu, HALAZIA, Guerrilla & HALA HALA.' },
         { id: 'faith', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'FAITH', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=3I30I8aPcTE', note: 'Part. 6 fan-favorite B-side primed for the ZERO TO ALL live setlist.' },
