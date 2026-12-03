@@ -318,6 +318,7 @@ document.addEventListener('DOMContentLoaded', () => {
                       <span>${linkMemberMentions(t.title)}</span>
                       ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
                       ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
+                      ${t.warning ? `<span class="badge badge-warn">⚠️ ${t.warning}</span>` : ''}
                     </div>
                     <div class="track-note">${linkMemberMentions(t.note)}</div>
                   </div>

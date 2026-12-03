@@ -266,6 +266,7 @@ h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
 .badge-canon { background: rgba(16, 185, 129, 0.12); color: #6EE7B7; border-color: rgba(16, 185, 129, 0.28); }
 .badge-theory { background: var(--gold-soft); color: #FDE68A; border-color: rgba(212, 175, 55, 0.3); }
 .badge-crimson { background: var(--accent-soft); color: #FCA5A5; border-color: var(--accent-border); }
+.badge-warn { background: rgba(245, 158, 11, 0.16); color: #FCD34D; border-color: rgba(245, 158, 11, 0.45); }
 .badge-nick { background: rgba(99, 102, 241, 0.16); color: #C7D2FE; border-color: rgba(99, 102, 241, 0.35); text-transform: none; letter-spacing: 0.02em; }
 
 .btn {
