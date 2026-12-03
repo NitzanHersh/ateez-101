@@ -551,6 +551,27 @@ h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
 .era-lore { font-size: 0.9rem; color: var(--text-muted); max-width: 82ch; }
 
 .track-list { display: flex; flex-direction: column; }
+.album-subheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--border);
+}
+.album-name {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #FCA5A5;
+}
+.album-count {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-dim);
+}
 .track-row {
   display: grid;
   grid-template-columns: auto 1fr auto;

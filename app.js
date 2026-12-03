@@ -261,40 +261,60 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    container.innerHTML = filteredEras.map(era => `
+    container.innerHTML = filteredEras.map(era => {
+      const albumGroups = [];
+      const groupMap = new Map();
+      era.tracks.forEach(t => {
+        const key = t.album || era.title;
+        if (!groupMap.has(key)) {
+          const grp = { album: key, tracks: [] };
+          groupMap.set(key, grp);
+          albumGroups.push(grp);
+        }
+        groupMap.get(key).tracks.push(t);
+      });
+
+      return `
       <div class="era-block">
         <div class="era-header">
           <div class="era-title-row">
             <h2>${era.title}</h2>
-            <span class="badge">${era.tracks.length} tracks</span>
+            <span class="badge">${era.tracks.length} ${era.tracks.length === 1 ? 'track' : 'tracks'}</span>
           </div>
           <p class="era-lore">${linkMemberMentions(era.lore)}</p>
         </div>
         <div class="track-list">
-          ${era.tracks.map(t => {
-            const isLearned = learnedSongs.has(t.id);
-            const isWatched = watchedMVs.has(t.id);
-            return `
-              <div class="track-row ${isLearned ? 'learned' : ''}">
-                <button class="check-btn ${isLearned ? 'checked' : ''}" data-song-toggle="${t.id}" aria-label="Mark ${t.title} learned">✓</button>
-                <div>
-                  <div class="track-title">
-                    <span>${linkMemberMentions(t.title)}</span>
-                    ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
-                    ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
+          ${albumGroups.map(grp => `
+            <div class="album-subheader">
+              <span class="album-name">${grp.album}</span>
+              <span class="album-count">${grp.tracks.length} ${grp.tracks.length === 1 ? 'song' : 'songs'}</span>
+            </div>
+            ${grp.tracks.map(t => {
+              const isLearned = learnedSongs.has(t.id);
+              const isWatched = watchedMVs.has(t.id);
+              return `
+                <div class="track-row ${isLearned ? 'learned' : ''}">
+                  <button class="check-btn ${isLearned ? 'checked' : ''}" data-song-toggle="${t.id}" aria-label="Mark ${t.title} learned">✓</button>
+                  <div>
+                    <div class="track-title">
+                      <span>${linkMemberMentions(t.title)}</span>
+                      ${t.lore ? '<span class="badge badge-canon">Lore</span>' : ''}
+                      ${t.mv ? '<span class="badge badge-crimson">MV</span>' : ''}
+                    </div>
+                    <div class="track-note">${linkMemberMentions(t.note)}</div>
                   </div>
-                  <div class="track-note">${linkMemberMentions(t.note)}</div>
+                  <div class="track-actions">
+                    ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.mv ? 'Watch MV ↗' : 'Listen ↗'}</a>` : ''}
+                    ${t.mv ? `<button class="mv-check ${isWatched ? 'watched' : ''}" data-mv-toggle="${t.id}">${isWatched ? '✓ Watched' : 'Mark Watched'}</button>` : ''}
+                  </div>
                 </div>
-                <div class="track-actions">
-                  ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.mv ? 'Watch MV ↗' : 'Listen ↗'}</a>` : ''}
-                  ${t.mv ? `<button class="mv-check ${isWatched ? 'watched' : ''}" data-mv-toggle="${t.id}">${isWatched ? '✓ Watched' : 'Mark Watched'}</button>` : ''}
-                </div>
-              </div>
-            `;
-          }).join('')}
+              `;
+            }).join('')}
+          `).join('')}
         </div>
       </div>
-    `).join('');
+    `;
+    }).join('');
   }
 
   function renderFandom() {

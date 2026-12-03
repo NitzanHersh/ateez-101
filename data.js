@@ -272,13 +272,13 @@ window.ATEEZ_DATA = {
       title: 'Act I — ZERO : FEVER Series (2020 – 2021 • Prequel)',
       lore: 'The chronological prequel told through Diary booklets: eight World A teens meet in an abandoned warehouse, turn the Cromer into World Z, and rescue Yeosang from his glass cell.',
       tracks: [
-        { id: 'inception', title: 'INCEPTION', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2NArH91kHoQ', note: 'Introduces the dream-state Cromer crossing and the “Be Free” bracelet.' },
-        { id: 'thanxx', title: 'THANXX', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=K7LY9Ta0eiY', note: 'Rebellious FEVER medley classic.' },
-        { id: 'fireworks', title: "Fireworks (I'm The One)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=xtcVwuauVV0', note: 'Early setlist igniter with relentless stage energy.' },
-        { id: 'deja-vu', title: 'Deja Vu', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nlnMDttgTbk', note: 'Sultry whisper-rap, Seonghwa’s killing part, and Yeosang’s closing Cromer shot mirrored 5 years later in “UP.”' },
-        { id: 'turbulence', title: 'Turbulence', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=80WvAnsHOdM', note: 'Mid-show emotional anchor; recalled by Sopro in GOLDEN HOUR Pt. 3 as “sorrow.”' },
-        { id: 'the-real', title: 'The Real (Heung Ver.)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=yxfCbV21ck8', note: 'Born on Kingdom: Legendary War; infused with traditional Korean instrumentation as a riotous encore closer.' },
-        { id: 'take-me-home', title: 'Take Me Home', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=uqgzjv8FM3c', note: 'Synthwave fan favorite with one of the best saxophone solos in K-pop.' }
+        { id: 'inception', album: 'ZERO : FEVER Part. 1 (Jul 2020)', title: 'INCEPTION', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2NArH91kHoQ', note: 'Introduces the dream-state Cromer crossing and the “Be Free” bracelet.' },
+        { id: 'thanxx', album: 'ZERO : FEVER Part. 1 (Jul 2020)', title: 'THANXX', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=K7LY9Ta0eiY', note: 'Rebellious FEVER medley classic.' },
+        { id: 'fireworks', album: 'ZERO : FEVER Part. 2 (Mar 2021)', title: "Fireworks (I'm The One)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=xtcVwuauVV0', note: 'Early setlist igniter with relentless stage energy.' },
+        { id: 'take-me-home', album: 'ZERO : FEVER Part. 2 (Mar 2021)', title: 'Take Me Home', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=uqgzjv8FM3c', note: 'Synthwave fan favorite with one of the best saxophone solos in K-pop.' },
+        { id: 'deja-vu', album: 'ZERO : FEVER Part. 3 (Sep 2021)', title: 'Deja Vu', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nlnMDttgTbk', note: 'Sultry whisper-rap, Seonghwa’s killing part, and Yeosang’s closing Cromer shot mirrored 5 years later in “UP.”' },
+        { id: 'turbulence', album: 'ZERO : FEVER EPILOGUE (Dec 2021)', title: 'Turbulence', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=80WvAnsHOdM', note: 'Mid-show emotional anchor; recalled by Sopro in GOLDEN HOUR Pt. 3 as “sorrow.”' },
+        { id: 'the-real', album: 'ZERO : FEVER EPILOGUE (Dec 2021)', title: 'The Real (Heung Ver.)', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=yxfCbV21ck8', note: 'Born on Kingdom: Legendary War; infused with traditional Korean instrumentation as a riotous encore closer.' }
       ]
     },
     {
@@ -286,14 +286,14 @@ window.ATEEZ_DATA = {
       title: 'Act II — TREASURE Series (2018 – 2020)',
       lore: 'Establishes the eight-pirate voyage across the desert in search of their personal “Treasure,” culminating in their clash with masked alter egos HALATEEZ and the banquet toast in Answer.',
       tracks: [
-        { id: 'pirate-king', title: 'Pirate King', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=RqJ1rH9M5G0', note: '2018 debut anthem. Its iconic “OOO-EEE-OOO” chant is directly sampled in 2026’s “UP.”' },
-        { id: 'say-my-name', title: 'Say My Name', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nKU4OVH18mE', note: 'Opening Morse code spells ATEEZ; Polybius square cipher flashes at 1:39 & 1:44. Introduces HALATEEZ.' },
-        { id: 'hala-hala', title: 'HALA HALA (Hearts Awakened, Live Alive)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=QbjmVyP9RFg', note: 'Pure HALATEEZ performance showcase; its rhythm and dance break return in “UP.”' },
-        { id: 'wave', title: 'WAVE', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=FIInyEWWW-s', note: 'Hongjoong’s “fishy fishy” and Mingi’s “geonbae” cheers. Later recalled by Sopro as “joy.”' },
-        { id: 'dancing-like-butterfly-wings', title: 'Dancing Like Butterfly Wings', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=1JvnEkxuIOI', note: 'Beloved TREASURE EP.3 encore anthem—euphoric chorus built for jumping and waving lightsticks with ATINY.' },
-        { id: 'wonderland', title: 'WONDERLAND (Symphony No. 9 Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=Z_BhMhZpAug', note: 'Kingdom theatrical staple anchored by Jongho’s soaring operatic high note.' },
-        { id: 'answer', title: 'Answer', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=yW7wZX3DUaY', note: 'Yeosang’s opening line recalls the Moroccan debut desert; ends with the white-clad antagonist’s arrival.' },
-        { id: 'win', title: 'WIN', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=qFtwDgkz_-E', note: 'High-octane pirate chant and perennial tour hype staple.' }
+        { id: 'pirate-king', album: 'TREASURE EP.1 : All To Zero (Oct 2018)', title: 'Pirate King', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=RqJ1rH9M5G0', note: '2018 debut anthem. Its iconic “OOO-EEE-OOO” chant is directly sampled in 2026’s “UP.”' },
+        { id: 'say-my-name', album: 'TREASURE EP.2 : Zero To One (Jan 2019)', title: 'Say My Name', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nKU4OVH18mE', note: 'Opening Morse code spells ATEEZ; Polybius square cipher flashes at 1:39 & 1:44. Introduces HALATEEZ.' },
+        { id: 'hala-hala', album: 'TREASURE EP.2 : Zero To One (Jan 2019)', title: 'HALA HALA (Hearts Awakened, Live Alive)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=QbjmVyP9RFg', note: 'Pure HALATEEZ performance showcase; its rhythm and dance break return in “UP.”' },
+        { id: 'wave', album: 'TREASURE EP.3 : One To All (Jun 2019)', title: 'WAVE', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=FIInyEWWW-s', note: 'Hongjoong’s “fishy fishy” and Mingi’s “geonbae” cheers. Later recalled by Sopro as “joy.”' },
+        { id: 'dancing-like-butterfly-wings', album: 'TREASURE EP.3 : One To All (Jun 2019)', title: 'Dancing Like Butterfly Wings', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=1JvnEkxuIOI', note: 'Beloved TREASURE EP.3 encore anthem—euphoric chorus built for jumping and waving lightsticks with ATINY.' },
+        { id: 'wonderland', album: 'TREASURE EP.FIN : All To Action (Oct 2019)', title: 'WONDERLAND (Symphony No. 9 Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=Z_BhMhZpAug', note: 'Kingdom theatrical staple anchored by Jongho’s soaring operatic high note.' },
+        { id: 'win', album: 'TREASURE EP.FIN : All To Action (Oct 2019)', title: 'WIN', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=qFtwDgkz_-E', note: 'High-octane pirate chant and perennial tour hype staple.' },
+        { id: 'answer', album: 'TREASURE EPILOGUE : Action To Answer (Jan 2020)', title: 'Answer', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=yW7wZX3DUaY', note: 'Yeosang’s opening line recalls the Moroccan debut desert; ends with the white-clad antagonist’s arrival.' }
       ]
     },
     {
@@ -301,14 +301,14 @@ window.ATEEZ_DATA = {
       title: 'Act III — THE WORLD Series (2022 – 2023)',
       lore: 'ATEEZ take up the HALATEEZ mantle in Strictland—waging street rebellion (MOVEMENT), infiltrating Prestige Academy (OUTLAW), and clashing with Z as the Cromer shatters (EP.FIN : WILL).',
       tracks: [
-        { id: 'guerrilla', title: 'Guerrilla (Flag Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2HcVZm_4qAI', note: 'Non-negotiable crowd centerpiece (“BREAK THE WALL!”). MOVEMENT teaser Morse code decoded to “Eyes in the sky.”' },
-        { id: 'cyberpunk', title: 'Cyberpunk', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=JWKaccs2IAM', note: 'Dark, sensual fan-favorite B-side with iconic chair choreography.' },
-        { id: 'bouncy', title: 'BOUNCY (K-HOT CHILLI PEPPERS)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=U0G5OA6ZH5w', note: 'Opened all 34 tracked In Your Fantasy shows. Undercover Prestige Academy infiltration with deadpan absurdities.' },
-        { id: 'wake-up', title: 'Wake Up', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=ZdmFxXMdQ7s', note: 'Features Hongjoong’s fastest rap verse on record, exploding straight into San’s raw vocal outburst.' },
-        { id: 'arriba', title: 'ARRIBA', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=_Pd5fZDV33M', note: 'Confirmed by Hongjoong as the musical prequel to “Crazy Form.”' },
-        { id: 'crazy-form', title: 'Crazy Form', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=9t57C7NcjWo', note: 'Continues BOUNCY with 4 official duo roles, nods to Illusion/HALAZIA/WONDERLAND, and a blue bird post-credit scene.' },
-        { id: 'matz', title: 'MATZ (Hongjoong & Seonghwa)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=3PA5FG1NX9U', note: '1998-liner unit anthem whose exact VFX cityscape is reused in 2026’s “UP.”' },
-        { id: 'its-you', title: "IT's You (Yeosang, San, Wooyoung)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=CeIODBamkQ0', note: 'Sultry unit fan favorite from EP.FIN : WILL.' }
+        { id: 'guerrilla', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Guerrilla (Flag Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2HcVZm_4qAI', note: 'Non-negotiable crowd centerpiece (“BREAK THE WALL!”). MOVEMENT teaser Morse code decoded to “Eyes in the sky.”' },
+        { id: 'cyberpunk', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Cyberpunk', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=JWKaccs2IAM', note: 'Dark, sensual fan-favorite B-side with iconic chair choreography.' },
+        { id: 'bouncy', album: 'THE WORLD EP.2 : OUTLAW (Jun 2023)', title: 'BOUNCY (K-HOT CHILLI PEPPERS)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=U0G5OA6ZH5w', note: 'Opened all 34 tracked In Your Fantasy shows. Undercover Prestige Academy infiltration with deadpan absurdities.' },
+        { id: 'wake-up', album: 'THE WORLD EP.2 : OUTLAW (Jun 2023)', title: 'Wake Up', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=ZdmFxXMdQ7s', note: 'Features Hongjoong’s fastest rap verse on record, exploding straight into San’s raw vocal outburst.' },
+        { id: 'arriba', album: 'THE WORLD EP.FIN : WILL (Dec 2023)', title: 'ARRIBA', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=_Pd5fZDV33M', note: 'Confirmed by Hongjoong as the musical prequel to “Crazy Form.”' },
+        { id: 'crazy-form', album: 'THE WORLD EP.FIN : WILL (Dec 2023)', title: 'Crazy Form', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=9t57C7NcjWo', note: 'Continues BOUNCY with 4 official duo roles, nods to Illusion/HALAZIA/WONDERLAND, and a blue bird post-credit scene.' },
+        { id: 'matz', album: 'THE WORLD EP.FIN : WILL (Dec 2023)', title: 'MATZ (Hongjoong & Seonghwa)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=3PA5FG1NX9U', note: '1998-liner unit anthem whose exact VFX cityscape is reused in 2026’s “UP.”' },
+        { id: 'its-you', album: 'THE WORLD EP.FIN : WILL (Dec 2023)', title: "IT's You (Yeosang, San, Wooyoung)", mv: true, lore: false, url: 'https://www.youtube.com/watch?v=CeIODBamkQ0', note: 'Sultry unit fan favorite from EP.FIN : WILL.' }
       ]
     },
     {
@@ -316,7 +316,7 @@ window.ATEEZ_DATA = {
       title: 'Act III — SPIN OFF : FROM THE WITNESS (Dec 2022)',
       lore: 'Told through an anonymous Strictland citizen (“the Witness”) grieving the missing HALATEEZ until a great bell rings and “a new Eight” arrive to reignite the revolution.',
       tracks: [
-        { id: 'halazia', title: 'HALAZIA', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SszP3hlQ55Y', note: 'Burning HALATEEZ scarecrow, Yeosang’s baritone under Jongho’s high notes, San pulling the orb down, and Seonghwa’s “Be Free” bracelet.' }
+        { id: 'halazia', album: 'SPIN OFF : FROM THE WITNESS (Dec 2022)', title: 'HALAZIA', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SszP3hlQ55Y', note: 'Burning HALATEEZ scarecrow, Yeosang’s baritone under Jongho’s high notes, San pulling the orb down, and Seonghwa’s “Be Free” bracelet.' }
       ]
     },
     {
@@ -324,15 +324,15 @@ window.ATEEZ_DATA = {
       title: 'Act IV — GOLDEN HOUR : Part. 1–3 (May 2024 – Jul 2025)',
       lore: 'Three years after returning to World A with a broken Cromer, Wooyoung awakens Sopro at Yeosang’s villa, pulling the crew into Sopro’s seductive spell (Lemon Drop & Club Lucifer).',
       tracks: [
-        { id: 'work', title: 'WORK', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=VGnOpZhsPk4', note: 'Satirical camp in World A’s desert palette; viral “Gotta work” hook.' },
-        { id: 'ice-on-my-teeth', title: 'Ice On My Teeth', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=5OflOlcHLb8', note: 'Classical strings meet sleek hip-hop swagger; Billboard 200 #1 era.' },
-        { id: 'lemon-drop', title: 'Lemon Drop', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=H4H99b1CjPU', note: 'First Billboard Hot 100 entry (#69). Replaces the forbidden apple with a lemon (purity + deception).' },
-        { id: 'in-your-fantasy', title: 'In Your Fantasy', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=JOF2ZTqvzwY', note: 'First all-English title track (#68 Hot 100), stepping into Sopro’s red-drenched Club Lucifer.' },
-        { id: 'blind', title: 'Blind', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=v6sNecIy7dA', note: 'Latin-infused tour staple.' },
-        { id: 'man-on-fire', title: 'Man on Fire', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=dWpu3zKKuhE', note: 'High-drama performance staple from the In Your Fantasy setlist.' },
-        { id: 'shaboom', title: 'Shaboom', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=CLrRC_UqcpA', note: 'Crowd-jumping festival banger.' },
-        { id: 'enough', title: 'Enough', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=7fg1n7KCnJg', note: 'Emotional tour anthem often paired with FIN : WILL.' },
-        { id: 'solos', title: '8 Member Solos (In Your Fantasy Edition)', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=NAEcctaVer8', note: 'Skin (Seonghwa), NO1 (Hongjoong), Slide to me (Yunho), Legacy (Yeosang), Creep (San), ROAR (Mingi), Sagittarius (Wooyoung), To be your light (Jongho).' }
+        { id: 'work', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'WORK', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=VGnOpZhsPk4', note: 'Satirical camp in World A’s desert palette; viral “Gotta work” hook.' },
+        { id: 'blind', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Blind', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=v6sNecIy7dA', note: 'Latin-infused tour staple.' },
+        { id: 'shaboom', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Shaboom', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=CLrRC_UqcpA', note: 'Crowd-jumping festival banger.' },
+        { id: 'ice-on-my-teeth', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Ice On My Teeth', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=5OflOlcHLb8', note: 'Classical strings meet sleek hip-hop swagger; Billboard 200 #1 era.' },
+        { id: 'man-on-fire', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Man on Fire', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=dWpu3zKKuhE', note: 'High-drama performance staple from the In Your Fantasy setlist.' },
+        { id: 'enough', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Enough', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=7fg1n7KCnJg', note: 'Emotional tour anthem often paired with FIN : WILL.' },
+        { id: 'lemon-drop', album: 'GOLDEN HOUR : Part. 3 (Jun 2025)', title: 'Lemon Drop', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=H4H99b1CjPU', note: 'First Billboard Hot 100 entry (#69). Replaces the forbidden apple with a lemon (purity + deception).' },
+        { id: 'in-your-fantasy', album: "GOLDEN HOUR : Part. 3 'In Your Fantasy Edition' (Jul 2025)", title: 'In Your Fantasy', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=JOF2ZTqvzwY', note: 'First all-English title track (#68 Hot 100), stepping into Sopro’s red-drenched Club Lucifer.' },
+        { id: 'solos', album: "GOLDEN HOUR : Part. 3 'In Your Fantasy Edition' (Jul 2025)", title: '8 Member Solos (In Your Fantasy Edition)', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=NAEcctaVer8', note: 'Skin (Seonghwa), NO1 (Hongjoong), Slide to me (Yunho), Legacy (Yeosang), Creep (San), ROAR (Mingi), Sagittarius (Wooyoung), To be your light (Jongho).' }
       ]
     },
     {
@@ -340,14 +340,14 @@ window.ATEEZ_DATA = {
       title: 'Act IV — GOLDEN HOUR : Part. 4–6 (Feb 2026 – Nov 2026)',
       lore: 'Sopro rises as a graveyard monster (Adrenaline), swallows Wooyoung as Yeosang dives in (BAD), and is healed by Wooyoung’s confession (Drip & UP), revealing World N.',
       tracks: [
-        { id: 'adrenaline', title: 'Adrenaline', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=vqkfEUqjl6Y', note: 'Part. 4 title track; ATEEZ hunt Sopro with Yunho’s spirit scanner.' },
-        { id: 'nasa', title: 'NASA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=tVJBWoof09Q', note: 'Explosive Part. 4 B-side lock for the 2027 setlist.' },
-        { id: 'bad', title: 'BAD', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=-q_S27LbNKU', note: 'Part. 5 smash with viral chest-popping heart formation dance break.' },
-        { id: 'mamacita', title: 'MAMACITA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=OgpWyR4fwzE', note: 'Part. 5 stage favorite alongside acclaimed B-sides Toxin and Fallin’.' },
-        { id: 'drip', title: 'Drip', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=iqQWCYMlMw0', note: 'Part. 6 pre-release. Crashed ship & frozen TV mirror Crazy Form; 100% practical sets & human VFX (no AI).' },
-        { id: 'up', title: 'UP', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SGovymtCzvA', note: 'Part. 6 title track (#90 Hot 100). Samples Pirate King, reuses MATZ buildings, and packs callbacks to Say My Name, Deja Vu, HALAZIA, Guerrilla & HALA HALA.' },
-        { id: 'faith', title: 'FAITH', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=3I30I8aPcTE', note: 'Part. 6 fan-favorite B-side primed for the ZERO TO ALL live setlist.' },
-        { id: 'hollow-victory', title: 'Hollow Victory', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=hidB035e8d4', note: 'Dramatic Part. 6 B-side standout built for the ZERO TO ALL live setlist.' }
+        { id: 'adrenaline', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'Adrenaline', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=vqkfEUqjl6Y', note: 'Part. 4 title track; ATEEZ hunt Sopro with Yunho’s spirit scanner.' },
+        { id: 'nasa', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'NASA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=tVJBWoof09Q', note: 'Explosive Part. 4 B-side lock for the 2027 setlist.' },
+        { id: 'bad', album: 'GOLDEN HOUR : Part. 5 (2026)', title: 'BAD', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=-q_S27LbNKU', note: 'Part. 5 smash with viral chest-popping heart formation dance break.' },
+        { id: 'mamacita', album: 'GOLDEN HOUR : Part. 5 (2026)', title: 'MAMACITA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=OgpWyR4fwzE', note: 'Part. 5 stage favorite alongside acclaimed B-sides Toxin and Fallin’.' },
+        { id: 'drip', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'Drip', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=iqQWCYMlMw0', note: 'Part. 6 pre-release. Crashed ship & frozen TV mirror Crazy Form; 100% practical sets & human VFX (no AI).' },
+        { id: 'up', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'UP', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SGovymtCzvA', note: 'Part. 6 title track (#90 Hot 100). Samples Pirate King, reuses MATZ buildings, and packs callbacks to Say My Name, Deja Vu, HALAZIA, Guerrilla & HALA HALA.' },
+        { id: 'faith', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'FAITH', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=3I30I8aPcTE', note: 'Part. 6 fan-favorite B-side primed for the ZERO TO ALL live setlist.' },
+        { id: 'hollow-victory', album: 'GOLDEN HOUR : Part. 6 (Nov 2026)', title: 'Hollow Victory', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=hidB035e8d4', note: 'Dramatic Part. 6 B-side standout built for the ZERO TO ALL live setlist.' }
       ]
     }
   ],
