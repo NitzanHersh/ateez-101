@@ -321,6 +321,11 @@ document.addEventListener('DOMContentLoaded', () => {
                       ${t.warning ? `<span class="badge badge-warn">⚠️ ${t.warning}</span>` : ''}
                     </div>
                     <div class="track-note">${linkMemberMentions(t.note)}</div>
+                    ${t.soloMvs && t.soloMvs.length ? `
+                      <div class="solo-mv-grid">
+                        ${t.soloMvs.map(s => `<a class="solo-mv-chip" href="${s.url}" target="_blank" rel="noopener" data-member-id="${s.memberId}"><strong>${s.title}</strong> <span>(${s.member})</span> ↗</a>`).join('')}
+                      </div>
+                    ` : ''}
                   </div>
                   <div class="track-actions">
                     ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.linkLabel || (t.mv ? 'Watch MV ↗' : 'Listen ↗')}</a>` : ''}

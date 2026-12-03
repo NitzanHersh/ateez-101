@@ -651,6 +651,30 @@ h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
 
 .track-title { font-weight: 700; font-size: 0.95rem; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .track-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 4px; }
+.solo-mv-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.solo-mv-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.solo-mv-chip strong { color: var(--text); font-weight: 700; }
+.solo-mv-chip:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: #FCA5A5;
+}
 .track-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 
 .mv-link {

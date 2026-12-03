@@ -356,14 +356,31 @@ window.ATEEZ_DATA = {
       ],
       tracks: [
         { id: 'work', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'WORK', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=VGnOpZhsPk4', note: 'Satirical camp in World A’s desert palette; viral “Gotta work” hook.' },
-        { id: 'blind', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Blind', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=v6sNecIy7dA', note: 'Latin-infused tour staple.' },
-        { id: 'shaboom', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Shaboom', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=CLrRC_UqcpA', note: 'Crowd-jumping festival banger.' },
+        { id: 'blind', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Blind', mv: false, lore: false, linkLabel: 'Watch MV ↗', url: 'https://youtu.be/gWoI4rOe8lU?si=4aD57Kl8bMAiumFN', note: 'Latin-infused tour staple.' },
+        { id: 'shaboom', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Shaboom', mv: false, lore: false, linkLabel: 'Watch MV ↗', url: 'https://youtu.be/y2lGkw0eGsg?si=aP8j-E5Oy-gFyxXi', note: 'Crowd-jumping festival banger.' },
         { id: 'ice-on-my-teeth', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Ice On My Teeth', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=5OflOlcHLb8', note: 'Classical strings meet sleek hip-hop swagger; Billboard 200 #1 era.' },
-        { id: 'man-on-fire', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Man on Fire', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=dWpu3zKKuhE', note: 'High-drama performance staple from the In Your Fantasy setlist.' },
-        { id: 'enough', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Enough', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=7fg1n7KCnJg', note: 'Emotional tour anthem often paired with FIN : WILL.' },
+        { id: 'man-on-fire', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Man on Fire', mv: false, lore: false, linkLabel: 'Watch MV ↗', url: 'https://youtu.be/ykZFWYhtmzA?si=kbfk6qSqDmn2elxX', note: 'High-drama performance staple from the In Your Fantasy setlist.' },
+        { id: 'enough', album: 'GOLDEN HOUR : Part. 2 (Nov 2024)', title: 'Enough', mv: false, lore: false, linkLabel: 'Watch MV ↗', url: 'https://youtu.be/7fg1n7KCnJg?si=POJRWMF9XsIt5IMA', note: 'Emotional tour anthem often paired with FIN : WILL.' },
         { id: 'lemon-drop', album: 'GOLDEN HOUR : Part. 3 (Jun 2025)', title: 'Lemon Drop', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=H4H99b1CjPU', note: 'First Billboard Hot 100 entry (#69). Replaces the forbidden apple with a lemon (purity + deception).' },
         { id: 'in-your-fantasy', album: "GOLDEN HOUR : Part. 3 'In Your Fantasy Edition' (Jul 2025)", title: 'In Your Fantasy', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=JOF2ZTqvzwY', note: 'First all-English title track (#68 Hot 100), stepping into Sopro’s red-drenched Club Lucifer.' },
-        { id: 'solos', album: "GOLDEN HOUR : Part. 3 'In Your Fantasy Edition' (Jul 2025)", title: '8 Member Solos (In Your Fantasy Edition)', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=NAEcctaVer8', note: 'Skin (Seonghwa), NO1 (Hongjoong), Slide to me (Yunho), Legacy (Yeosang), Creep (San), ROAR (Mingi), Sagittarius (Wooyoung), To be your light (Jongho).' }
+        {
+          id: 'solos',
+          album: "GOLDEN HOUR : Part. 3 'In Your Fantasy Edition' (Jul 2025)",
+          title: '8 Member Solos (In Your Fantasy Edition)',
+          mv: false,
+          lore: false,
+          note: 'All 8 members released official solo MVs under ATEEZ Present / FIX OFF:',
+          soloMvs: [
+            { memberId: 'seonghwa', member: 'Seonghwa', title: 'Skin', url: 'https://www.youtube.com/watch?v=XP7zqLMu-mM' },
+            { memberId: 'hongjoong', member: 'Hongjoong', title: 'NO1', url: 'https://www.youtube.com/watch?v=QXaDflrLjc8' },
+            { memberId: 'yunho', member: 'Yunho', title: 'Slide to me', url: 'https://www.youtube.com/watch?v=4IVedQnXps0' },
+            { memberId: 'yeosang', member: 'Yeosang', title: 'Legacy', url: 'https://www.youtube.com/watch?v=J2I21hGkbqo' },
+            { memberId: 'san', member: 'San', title: 'Creep', url: 'https://youtu.be/7xIsS7pUoao' },
+            { memberId: 'mingi', member: 'Mingi', title: 'ROAR', url: 'https://www.youtube.com/watch?v=mdIT5Z4cLlY' },
+            { memberId: 'wooyoung', member: 'Wooyoung', title: 'Sagittarius', url: 'https://youtu.be/HdJYRz0AL4c' },
+            { memberId: 'jongho', member: 'Jongho', title: 'To be your light', url: 'https://www.youtube.com/watch?v=DElqg7XL-s4' }
+          ]
+        }
       ]
     },
     {
