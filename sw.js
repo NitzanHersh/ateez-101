@@ -1,10 +1,10 @@
-const CACHE_NAME = 'ateez-101-v17';
+const CACHE_NAME = 'ateez-101-v18';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=17',
-  './data.js?v=17',
-  './app.js?v=17',
+  './styles.css?v=18',
+  './data.js?v=18',
+  './app.js?v=18',
   './manifest.json',
   './images/icon.svg'
 ];
