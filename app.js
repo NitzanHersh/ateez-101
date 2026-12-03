@@ -325,34 +325,6 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    if (e.target.id === 'spotify-toggle-btn') {
-      const dock = document.getElementById('spotify-dock');
-      if (dock) {
-        const minimized = dock.classList.toggle('is-minimized');
-        e.target.textContent = minimized ? 'Show Player' : 'Minimize';
-        e.target.setAttribute('aria-expanded', String(!minimized));
-      }
-      return;
-    }
-
-    if (e.target.id === 'spotify-size-btn') {
-      const dock = document.getElementById('spotify-dock');
-      const iframe = document.getElementById('spotify-embed-iframe');
-      if (dock) {
-        dock.classList.remove('is-minimized');
-        const toggleBtn = document.getElementById('spotify-toggle-btn');
-        if (toggleBtn) {
-          toggleBtn.textContent = 'Minimize';
-          toggleBtn.setAttribute('aria-expanded', 'true');
-        }
-        const expanded = dock.classList.toggle('is-expanded');
-        if (iframe) iframe.setAttribute('height', expanded ? '352' : '152');
-        e.target.textContent = expanded ? 'Mini Player' : 'Full List';
-        e.target.setAttribute('aria-expanded', String(expanded));
-      }
-      return;
-    }
-
     const tabBtn = e.target.closest('[data-tab]');
     if (tabBtn) { switchTab(tabBtn.dataset.tab); return; }
 
