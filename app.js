@@ -323,7 +323,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div class="track-note">${linkMemberMentions(t.note)}</div>
                   </div>
                   <div class="track-actions">
-                    ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.mv ? 'Watch MV ↗' : 'Listen ↗'}</a>` : ''}
+                    ${t.url ? `<a class="mv-link" href="${t.url}" target="_blank" rel="noopener">${t.linkLabel || (t.mv ? 'Watch MV ↗' : 'Listen ↗')}</a>` : ''}
                     ${t.mv ? `<button class="mv-check ${isWatched ? 'watched' : ''}" data-mv-toggle="${t.id}">${isWatched ? '✓ Watched' : 'Mark Watched'}</button>` : ''}
                   </div>
                 </div>

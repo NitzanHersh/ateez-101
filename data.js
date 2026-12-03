@@ -325,7 +325,7 @@ window.ATEEZ_DATA = {
       ],
       tracks: [
         { id: 'guerrilla', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Guerrilla (Flag Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2HcVZm_4qAI', note: 'Non-negotiable crowd centerpiece (“BREAK THE WALL!”). MOVEMENT teaser Morse code decoded to “Eyes in the sky.”' },
-        { id: 'cyberpunk', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Cyberpunk', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=JWKaccs2IAM', note: 'Dark, sensual fan-favorite B-side with iconic chair choreography.' },
+        { id: 'cyberpunk', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Cyberpunk', mv: false, lore: false, linkLabel: 'Watch MV ↗', url: 'https://youtu.be/zqpCho3mX-0?si=FIAJTEdbm7ij0Kn1', note: 'Dark, sensual fan-favorite B-side with iconic chair choreography.' },
         { id: 'bouncy', album: 'THE WORLD EP.2 : OUTLAW (Jun 2023)', title: 'BOUNCY (K-HOT CHILLI PEPPERS)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=U0G5OA6ZH5w', note: 'Opened all 34 tracked In Your Fantasy shows. Undercover Prestige Academy infiltration with deadpan absurdities.' },
         { id: 'wake-up', album: 'THE WORLD EP.2 : OUTLAW (Jun 2023)', title: 'Wake Up', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=ZdmFxXMdQ7s', note: 'Features Hongjoong’s fastest rap verse on record, exploding straight into San’s raw vocal outburst.' },
         { id: 'arriba', album: 'THE WORLD EP.FIN : WILL (Dec 2023)', title: 'ARRIBA', mv: false, lore: true, url: 'https://www.youtube.com/watch?v=_Pd5fZDV33M', note: 'Confirmed by Hongjoong as the musical prequel to “Crazy Form.”' },
