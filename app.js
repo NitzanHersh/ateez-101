@@ -295,6 +295,11 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="badge">${era.tracks.length} ${era.tracks.length === 1 ? 'track' : 'tracks'}</span>
           </div>
           <p class="era-lore">${linkMemberMentions(era.lore)}</p>
+          ${era.loreGuide && era.loreGuide.length ? `
+            <ul class="era-lore-guide">
+              ${era.loreGuide.map(item => `<li>${linkMemberMentions(item)}</li>`).join('')}
+            </ul>
+          ` : ''}
         </div>
         <div class="track-list">
           ${albumGroups.map(grp => `

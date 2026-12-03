@@ -276,6 +276,12 @@ window.ATEEZ_DATA = {
       id: 'fever',
       title: 'Act I — ZERO : FEVER Series (2020 – 2021 • Prequel)',
       lore: 'The chronological prequel told through Diary booklets: eight World A teens meet in an abandoned warehouse, turn the Cromer into World Z, and rescue Yeosang from his glass cell.',
+      loreGuide: [
+        '<strong>FEVER Pt. 1 (<em>INCEPTION</em>)</strong> → World A warehouse, Hongjoong gets the Cromer, and the crew crosses into World Z.',
+        '<strong>FEVER Pt. 2 (<em>Fireworks</em>)</strong> → World Z arrival, meeting the Grimes siblings &amp; Left Eye, and the raid on Guardians’ Island.',
+        '<strong>FEVER Pt. 3 (<em>Deja Vu</em>)</strong> → Hongjoong sees his HALATEEZ self; Yeosang is captured and smashes the Cromer, sending the other 7 back to World A.',
+        '<strong>FEVER EPILOGUE (<em>Turbulence</em> &amp; <em>The Real</em>)</strong> → <em>Turbulence</em> captures the boys’ emotional fallout back in World A before they steal the Mayan Cromer and return to save Yeosang, while <em>The Real (Heung Ver.)</em> is a standalone playful “school of swagger” MV rather than a strict Strictland plot scene.'
+      ],
       tracks: [
         { id: 'inception', album: 'ZERO : FEVER Part. 1 (Jul 2020)', title: 'INCEPTION', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2NArH91kHoQ', note: 'Introduces the dream-state Cromer crossing and the “Be Free” bracelet.' },
         { id: 'thanxx', album: 'ZERO : FEVER Part. 1 (Jul 2020)', title: 'THANXX', mv: true, lore: false, url: 'https://www.youtube.com/watch?v=K7LY9Ta0eiY', note: 'Rebellious FEVER medley classic.' },
@@ -290,6 +296,13 @@ window.ATEEZ_DATA = {
       id: 'treasure',
       title: 'Act II — TREASURE Series (2018 – 2020)',
       lore: 'Establishes the eight-pirate voyage across the desert in search of their personal “Treasure,” culminating in their clash with masked alter egos HALATEEZ and the banquet toast in Answer.',
+      loreGuide: [
+        '<strong>EP.1 (<em>Pirate King</em>)</strong> → Desert voyage establishing the eight pirates searching for their personal “Treasure” (set chronologically after <em>Say My Name</em> per Hongjoong).',
+        '<strong>EP.2 (<em>Say My Name</em> &amp; <em>HALA HALA</em>)</strong> → Introduces masked alter egos HALATEEZ, Yeosang trapped in the glass box, and the Morse code broadcast (<em>ATEEZ</em>).',
+        '<strong>EP.3 (<em>WAVE</em> &amp; <em>Dancing Like Butterfly Wings</em>)</strong> → Sunlit daydream (<em>Illusion</em> → <em>WAVE</em>) hiding a dormant clear-form Sopro and joy later recalled in GOLDEN HOUR.',
+        '<strong>EP.FIN (<em>WONDERLAND</em> &amp; <em>WIN</em>)</strong> → Marching through parallel staircases and grand pirate theatrics toward their confrontation in Strictland.',
+        '<strong>EPILOGUE (<em>Answer</em>)</strong> → ATEEZ and HALATEEZ share a banquet toast—interrupted by the Man in White, the first visual appearance of an Android Guardian.'
+      ],
       tracks: [
         { id: 'pirate-king', album: 'TREASURE EP.1 : All To Zero (Oct 2018)', title: 'Pirate King', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=RqJ1rH9M5G0', note: '2018 debut anthem. Its iconic “OOO-EEE-OOO” chant is directly sampled in 2026’s “UP.”' },
         { id: 'say-my-name', album: 'TREASURE EP.2 : Zero To One (Jan 2019)', title: 'Say My Name', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=nKU4OVH18mE', note: 'Opening Morse code spells ATEEZ; Polybius square cipher flashes at 1:39 & 1:44. Introduces HALATEEZ.' },
@@ -305,6 +318,11 @@ window.ATEEZ_DATA = {
       id: 'world',
       title: 'Act III — THE WORLD Series (2022 – 2023)',
       lore: 'ATEEZ take up the HALATEEZ mantle in Strictland—waging street rebellion (MOVEMENT), infiltrating Prestige Academy (OUTLAW), and clashing with Z as the Cromer shatters (EP.FIN : WILL).',
+      loreGuide: [
+        '<strong>EP.1 : MOVEMENT (<em>Guerrilla</em> &amp; <em>Cyberpunk</em>)</strong> → ATEEZ take up the Black Pirates’ mantle in Strictland, using Left Eye’s chip breakers to wake citizens onto the Black Link (“BREAK THE WALL!”).',
+        '<strong>EP.2 : OUTLAW (<em>BOUNCY</em> &amp; <em>Wake Up</em>)</strong> → Six months undercover in duo disguises (cops, bar gunmen, bikers) infiltrating Prestige Academy and allying with Thunder.',
+        '<strong>EP.FIN : WILL (<em>Crazy Form</em>, <em>ARRIBA</em>, <em>MATZ</em>, <em>IT’s You</em>)</strong> → Left Eye gifts them Sopro; Z smashes the Cromer during their escape and is shot dead by the Thunder Leader as the dimensional surge throws ATEEZ back to World A (Blue Bird post-credit scene).'
+      ],
       tracks: [
         { id: 'guerrilla', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Guerrilla (Flag Ver.)', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=2HcVZm_4qAI', note: 'Non-negotiable crowd centerpiece (“BREAK THE WALL!”). MOVEMENT teaser Morse code decoded to “Eyes in the sky.”' },
         { id: 'cyberpunk', album: 'THE WORLD EP.1 : MOVEMENT (Jul 2022)', title: 'Cyberpunk', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=JWKaccs2IAM', note: 'Dark, sensual fan-favorite B-side with iconic chair choreography.' },
@@ -320,6 +338,9 @@ window.ATEEZ_DATA = {
       id: 'spinoff',
       title: 'Act III — SPIN OFF : FROM THE WITNESS (Dec 2022)',
       lore: 'Told through an anonymous Strictland citizen (“the Witness”) grieving the missing HALATEEZ until a great bell rings and “a new Eight” arrive to reignite the revolution.',
+      loreGuide: [
+        '<strong>FROM THE WITNESS (<em>HALAZIA</em>)</strong> → Set in Strictland between <em>MOVEMENT</em> and <em>OUTLAW</em>; told from an oppressed citizen’s perspective grieving the burning HALATEEZ scarecrow until a great bell rings and “a new Eight” arrive to reignite hope.'
+      ],
       tracks: [
         { id: 'halazia', album: 'SPIN OFF : FROM THE WITNESS (Dec 2022)', title: 'HALAZIA', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=SszP3hlQ55Y', note: 'Burning HALATEEZ scarecrow, Yeosang’s baritone under Jongho’s high notes, San pulling the orb down, and Seonghwa’s “Be Free” bracelet.' }
       ]
@@ -328,6 +349,11 @@ window.ATEEZ_DATA = {
       id: 'gh13',
       title: 'Act IV — GOLDEN HOUR : Part. 1–3 (May 2024 – Jul 2025)',
       lore: 'Three years after returning to World A with a broken Cromer, Wooyoung awakens Sopro at Yeosang’s villa, pulling the crew into Sopro’s seductive spell (Lemon Drop & Club Lucifer).',
+      loreGuide: [
+        '<strong>Part. 1 (<em>WORK</em>, <em>Blind</em>, <em>Shaboom</em>)</strong> → Three years back in World A with a broken Cromer, the eight drift into separate adult careers (“living outside our dreams”) in satirical desert camp.',
+        '<strong>Part. 2 (<em>Ice On My Teeth</em>, <em>Man on Fire</em>, <em>Enough</em>)</strong> → Wooyoung steals and awakens Sopro from Yeosang’s villa cabinet; Sopro begins absorbing and amplifying human emotions like joy and obsession.',
+        '<strong>Part. 3 &amp; In Your Fantasy Edition (<em>Lemon Drop</em>, <em>In Your Fantasy</em>, <em>8 Solos</em>)</strong> → Sopro pulls the crew into its seductive red-drenched Club Lucifer spell (swapping the forbidden apple for a lemon), while each solo explores an individual member’s inner fantasy.'
+      ],
       tracks: [
         { id: 'work', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'WORK', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=VGnOpZhsPk4', note: 'Satirical camp in World A’s desert palette; viral “Gotta work” hook.' },
         { id: 'blind', album: 'GOLDEN HOUR : Part. 1 (May 2024)', title: 'Blind', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=v6sNecIy7dA', note: 'Latin-infused tour staple.' },
@@ -344,6 +370,11 @@ window.ATEEZ_DATA = {
       id: 'gh46',
       title: 'Act IV — GOLDEN HOUR : Part. 4–6 (Feb 2026 – Nov 2026)',
       lore: 'Sopro rises as a graveyard monster (Adrenaline), swallows Wooyoung as Yeosang dives in (BAD), and is healed by Wooyoung’s confession (Drip & UP), revealing World N.',
+      loreGuide: [
+        '<strong>Part. 4 (<em>Adrenaline</em> &amp; <em>NASA</em>)</strong> → After being stomped into the dirt, Sopro rises as a graveyard monster; ATEEZ reunite and hunt it with Yunho’s spirit scanner.',
+        '<strong>Part. 5 (<em>BAD</em> &amp; <em>MAMACITA</em>)</strong> → Sopro escalates in rage and swallows Wooyoung whole as Yeosang dives in after him.',
+        '<strong>Part. 6 (<em>Drip</em>, <em>UP</em>, <em>FAITH</em>, <em>Hollow Victory</em>)</strong> → Crashed ship &amp; frozen TV mirror <em>Crazy Form</em> (<em>Drip</em>); San broadcasts music into the tornado and Wooyoung’s confession heals Sopro (<em>UP</em> packs callbacks to every prior era), while Yunho reportedly meets a girl from <strong>World N</strong>.'
+      ],
       tracks: [
         { id: 'adrenaline', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'Adrenaline', mv: true, lore: true, url: 'https://www.youtube.com/watch?v=vqkfEUqjl6Y', note: 'Part. 4 title track; ATEEZ hunt Sopro with Yunho’s spirit scanner.' },
         { id: 'nasa', album: 'GOLDEN HOUR : Part. 4 (Feb 2026)', title: 'NASA', mv: false, lore: false, url: 'https://www.youtube.com/watch?v=tVJBWoof09Q', note: 'Explosive Part. 4 B-side lock for the 2027 setlist.' },
