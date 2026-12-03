@@ -462,6 +462,39 @@ h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; }
 .act-years { font-size: 0.8rem; color: var(--text-dim); margin-top: 2px; }
 .act-text { color: var(--text-muted); font-size: 0.94rem; }
 .act-text strong { color: var(--text); font-weight: 600; }
+.act-content { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.act-video {
+  background: #0B101B;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.act-video-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+.act-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.act-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
 
 .glossary-grid {
   display: grid;

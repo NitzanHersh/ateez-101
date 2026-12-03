@@ -193,7 +193,20 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="act-era">${a.era}</div>
             <div class="act-years">${a.years}</div>
           </div>
-          <div class="act-text">${linkMemberMentions(a.text)}</div>
+          <div class="act-content">
+            <div class="act-text">${linkMemberMentions(a.text)}</div>
+            ${a.video ? `
+              <div class="act-video">
+                <div class="act-video-head">
+                  <span>${a.video.title}</span>
+                  <a class="mv-link" href="${a.video.url}" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+                </div>
+                <div class="act-video-frame">
+                  <iframe src="https://www.youtube.com/embed/${a.video.id}" title="${a.video.title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+              </div>
+            ` : ''}
+          </div>
         </article>
       </div>
     `).join('');
